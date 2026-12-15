@@ -82,8 +82,14 @@ p { margin: 0; }
   background-image: linear-gradient(to top, #F2B705 0 3px, #2E7D4F 3px 9px, #E8711A 9px 13px, #C2185B 13px 21px, #5B2A6E 21px 26px);
   background-size: 100% 26px; background-position: left bottom; background-repeat: repeat-y;
 }
-.stripes { height: calc(env(safe-area-inset-top) + 26px); }
-.statusbar { position: fixed; top: 0; left: 0; right: 0; height: env(safe-area-inset-top); z-index: 40; pointer-events: none; }
+/* The stripes reach 100vh above the page, so pulling down past the top shows more stripes */
+.stripes { height: calc(100vh + env(safe-area-inset-top) + 26px); margin-top: -100vh; }
+/* Behind the clock and battery: clear at the top of the page, frosted glass once you scroll */
+.statusbar {
+  position: fixed; top: 0; left: 0; right: 0; height: env(safe-area-inset-top); z-index: 40; pointer-events: none;
+  background-image: none; background-color: rgba(43, 24, 38, 0); transition: background-color .25s ease;
+}
+.statusbar.on { background-color: rgba(43, 24, 38, .5); -webkit-backdrop-filter: blur(18px) saturate(1.5); backdrop-filter: blur(18px) saturate(1.5); }
 .band {
   height: 14px; width: 100%; background-color: #2E7D4F;
   background-image: linear-gradient(45deg, transparent 38%, #F2B705 38% 62%, transparent 62%), linear-gradient(-45deg, transparent 38%, #F2B705 38% 62%, transparent 62%);
@@ -399,6 +405,7 @@ html[data-mode="dark"] .moon { fill: #F6EBDD; }
 /* Driver screen */
 .driver { position: fixed; inset: 0; z-index: 50; background: #FFF8EC; color: #3B1F3F; display: flex; flex-direction: column; padding: 0 22px calc(env(safe-area-inset-bottom) + 22px); overflow: auto; }
 .driver .stripes, .driver .band { margin: 0 -22px; width: auto; }
+.driver .stripes { height: calc(env(safe-area-inset-top) + 26px); }
 .driver .please { font-size: 1.5rem; font-weight: 700; color: #C2185B; margin-top: 24px; }
 .driver .dest { font-family: var(--display); font-size: 2.4rem; line-height: 1.1; margin-top: 10px; white-space: pre-line; }
 .driver .dest-addr { font-size: 1.6rem; font-weight: 700; line-height: 1.25; margin-top: 12px; white-space: pre-line; }
@@ -435,7 +442,7 @@ html[data-mode="dark"] {
   color-scheme: dark;
 }
 html[data-mode="dark"] body { background-image: radial-gradient(ellipse 120% 50% at 50% -8%, rgba(232,113,26,.16), transparent 70%), var(--texture); }
-html[data-mode="dark"] .stripes, html[data-mode="dark"] .statusbar { background-image: linear-gradient(to top, #F5C63A 0 3px, #2E7D4F 3px 9px, #E8711A 9px 13px, #C2185B 13px 21px, #2A8C85 21px 26px); }
+html[data-mode="dark"] .stripes { background-image: linear-gradient(to top, #F5C63A 0 3px, #2E7D4F 3px 9px, #E8711A 9px 13px, #C2185B 13px 21px, #2A8C85 21px 26px); }
 html[data-mode="dark"] .card, html[data-mode="dark"] .tile, html[data-mode="dark"] .tool, html[data-mode="dark"] .dayrow,
 html[data-mode="dark"] .placerow, html[data-mode="dark"] .pass, html[data-mode="dark"] .stamp, html[data-mode="dark"] .glance a {
   background-image: repeating-linear-gradient(0deg, rgba(255,255,255,.022) 0 1px, transparent 1px 3px), linear-gradient(160deg, rgba(245,154,85,.06), transparent 55%);
@@ -456,6 +463,7 @@ html[data-mode="dark"] .sc-far { fill: #5C3A2C; }
 html[data-mode="dark"] .hero .ground { background: #0E0A08; }
 html[data-mode="dark"] .next { background: var(--paper); }
 html[data-mode="dark"] .tabbar { background: #241D18; }
+html[data-mode="dark"] .statusbar.on { background-color: rgba(18, 13, 10, .55); }
 
 /* Woven underline on section headings (both modes) */
 .section > h2::after { content: ''; display: block; width: 54px; height: 5px; margin-top: 7px; border-radius: 1px; background: linear-gradient(90deg, #C2185B 0 33%, #E8711A 33% 66%, #F2B705 66%); }
@@ -1680,12 +1688,18 @@ function render(keepScroll) {
   tabbar.style.display = r === 'driver' ? 'none' : '';
   const route = parts.join('/');
   if (!keepScroll && route !== lastRoute) window.scrollTo(0, 0);
+  syncStatusbar();
   lastRoute = route;
   if (r === 'tool' && a === 'money') updateMoney();
   const titles = { today: 'Today', schedule: 'Schedule', flights: 'Flights', explore: 'Explore', tools: 'Tools' };
   document.title = 'Pocket Peru' + (titles[tab] && r !== 'today' ? ' – ' + titles[tab] : '');
 }
 window.addEventListener('hashchange', () => render());
+function syncStatusbar() {
+  const sb = document.querySelector('.statusbar'); if (!sb) return;
+  sb.classList.toggle('on', window.scrollY > 22);
+}
+window.addEventListener('scroll', syncStatusbar, { passive: true });
 
 /* ---------- Events ---------- */
 document.addEventListener('click', (ev) => {
