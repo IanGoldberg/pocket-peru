@@ -67,7 +67,7 @@ button, input { font: inherit; color: inherit; }
 a { color: inherit; }
 img, svg { display: block; }
 .wrap { max-width: 560px; margin: 0 auto; padding: 0 16px; }
-h1, h2, h3 { font-family: var(--display); font-weight: 400; margin: 0; line-height: 1.1; }
+h1, h2, h3 { font-family: var(--display); font-weight: 400; margin: 0; line-height: 1.15; }
 h1 { font-size: 2rem; }
 h2 { font-size: 1.3rem; }
 h3 { font-size: 1.08rem; }
@@ -77,7 +77,13 @@ p { margin: 0; }
 :focus-visible { outline: 3px solid var(--orange); outline-offset: 2px; border-radius: 4px; }
 
 /* ===== Woven pieces ===== */
-.stripes { height: calc(env(safe-area-inset-top) + 30px); background: linear-gradient(to top, #F2B705 0 4px, #2E7D4F 4px 10px, #E8711A 10px 14px, #C2185B 14px 22px, #F2B705 22px 25px, #5B2A6E 25px); }
+/* Woven stripes: the pattern repeats upward so it also fills the area behind the clock and battery */
+.stripes, .statusbar {
+  background-image: linear-gradient(to top, #F2B705 0 3px, #2E7D4F 3px 9px, #E8711A 9px 13px, #C2185B 13px 21px, #5B2A6E 21px 26px);
+  background-size: 100% 26px; background-position: left bottom; background-repeat: repeat-y;
+}
+.stripes { height: calc(env(safe-area-inset-top) + 26px); }
+.statusbar { position: fixed; top: 0; left: 0; right: 0; height: env(safe-area-inset-top); z-index: 40; pointer-events: none; }
 .band {
   height: 14px; width: 100%; background-color: #2E7D4F;
   background-image: linear-gradient(45deg, transparent 38%, #F2B705 38% 62%, transparent 62%), linear-gradient(-45deg, transparent 38%, #F2B705 38% 62%, transparent 62%);
@@ -99,11 +105,14 @@ p { margin: 0; }
 .chip-day svg { width: 16px; height: 16px; }
 .hero .clock { font-size: .82rem; font-weight: 700; color: var(--ink-2); text-align: right; line-height: 1.25; }
 .hero .clock b { font-family: var(--display); font-weight: 400; color: var(--ink); font-size: 1rem; }
-.hero h1 { font-size: 2.05rem; margin-top: 10px; line-height: 1.05; }
+.hero h1 { font-size: 2.05rem; margin-top: 12px; line-height: 1.12; }
+html[data-mode="dark"] .hero h1, html[data-mode="dark"] .count-big { margin-top: 4px; }
+.moon { fill: #F2B705; }
+html[data-mode="dark"] .moon { fill: #F6EBDD; }
 .hero .sub { margin-top: 4px; color: var(--ink-2); font-size: 1rem; }
 .hero svg.scene { width: 100%; height: auto; margin-top: 0; max-width: 560px; margin-left: auto; margin-right: auto; }
 .hero .ground { height: 6px; background: #3B1F3F; }
-.count-big { font-family: var(--display); font-size: 4rem; line-height: .95; margin-top: 12px; color: var(--magenta); }
+.count-big { font-family: var(--display); font-size: 4rem; line-height: 1.1; margin-top: 10px; padding-top: .04em; color: var(--magenta); }
 
 /* ===== Page header for inner pages ===== */
 .pagehead { padding: 0 0 14px; }
@@ -204,9 +213,8 @@ p { margin: 0; }
 /* Diamond day patch */
 .patch { position: relative; width: 58px; height: 58px; display: grid; place-items: center; flex-shrink: 0; }
 .patch svg { position: absolute; inset: 0; width: 100%; height: 100%; }
-.patch b { position: relative; font-family: var(--display); font-weight: 400; font-size: 1.35rem; color: #FFF4E2; line-height: 1; }
+.patch-n { font-family: var(--display); font-size: 24px; fill: #FFF4E2; }
 .patch.big { width: 76px; height: 76px; }
-.patch.big b { font-size: 1.8rem; }
 
 /* Day list (Schedule) */
 .days { list-style: none; padding: 0; margin: 0; }
@@ -427,7 +435,7 @@ html[data-mode="dark"] {
   color-scheme: dark;
 }
 html[data-mode="dark"] body { background-image: radial-gradient(ellipse 120% 50% at 50% -8%, rgba(232,113,26,.16), transparent 70%), var(--texture); }
-html[data-mode="dark"] .stripes { background: linear-gradient(to top, #F5C63A 0 4px, #2E7D4F 4px 10px, #E8711A 10px 14px, #C2185B 14px 22px, #F5C63A 22px 25px, #3A2318 25px); }
+html[data-mode="dark"] .stripes, html[data-mode="dark"] .statusbar { background-image: linear-gradient(to top, #F5C63A 0 3px, #2E7D4F 3px 9px, #E8711A 9px 13px, #C2185B 13px 21px, #2A8C85 21px 26px); }
 html[data-mode="dark"] .card, html[data-mode="dark"] .tile, html[data-mode="dark"] .tool, html[data-mode="dark"] .dayrow,
 html[data-mode="dark"] .placerow, html[data-mode="dark"] .pass, html[data-mode="dark"] .stamp, html[data-mode="dark"] .glance a {
   background-image: repeating-linear-gradient(0deg, rgba(255,255,255,.022) 0 1px, transparent 1px 3px), linear-gradient(160deg, rgba(245,154,85,.06), transparent 55%);
@@ -436,6 +444,7 @@ html[data-mode="dark"] .placerow, html[data-mode="dark"] .pass, html[data-mode="
 html[data-mode="dark"] .dayrow.today { box-shadow: 0 2px 0 #0E0A08; }
 html[data-mode="dark"] .hero h1, html[data-mode="dark"] .tabtitle h1, html[data-mode="dark"] .pagehead h1, html[data-mode="dark"] .count-big {
   background: var(--title-grad); -webkit-background-clip: text; background-clip: text; color: transparent;
+  padding: .14em 0 .08em;
 }
 html[data-mode="dark"] .back, html[data-mode="dark"] .btn.primary, html[data-mode="dark"] .seg button[aria-pressed="true"], html[data-mode="dark"] .pass .top {
   background: var(--weave-grad); color: #FFF4E2; box-shadow: 0 2px 0 #0E0A08;
@@ -1103,7 +1112,8 @@ function peruClock() {
 }
 
 /* ---------- Trip helpers ---------- */
-const esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+const esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]))
+  .replace(/(\d) (ft|AM|PM|min|hr|lb|kg|hours)\b/g, '$1\u00a0$2');
 const groupFlights = (g) => Object.keys(FLIGHTS).filter((k) => !g || FLIGHTS[k].groups.includes(g)).map((k) => Object.assign({ id: k }, FLIGHTS[k]));
 const depTs = (f) => ts(f.date, f.dep, f.depTz);
 const arrTs = (f) => ts(f.date, f.arr, f.arrTz);
@@ -1149,7 +1159,7 @@ function sceneFor(t) {
 const DIAMOND = '<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 0l3 3v2h2l3 3-3 3h-2v2l-3 3-3-3v-2H3L0 8l3-3h2V3z" fill="#F2B705"/><rect x="6" y="6" width="4" height="4" fill="#C2185B"/></svg>';
 function scene(city, night) {
   const sky = night
-    ? `<circle cx="318" cy="30" r="15" fill="#F6EBDD"/><circle cx="325" cy="25" r="13" fill="var(--wool)"/>` + [[40,20],[90,34],[150,14],[200,30],[250,12],[370,40],[120,50]].map(([x, y]) => `<path d="M${x - 3} ${y}h6M${x} ${y - 3}v6" stroke="#F2B705" stroke-width="1.6"/>`).join('')
+    ? `<mask id="moon"><rect width="390" height="120" fill="#fff"/><circle cx="326" cy="24" r="13" fill="#000"/></mask><circle class="moon" cx="318" cy="30" r="15" mask="url(#moon)"/>` + [[40,20],[90,34],[150,14],[200,30],[250,12],[370,40],[120,50]].map(([x, y]) => `<path d="M${x - 3} ${y}h6M${x} ${y - 3}v6" stroke="#F2B705" stroke-width="1.6"/>`).join('')
     : `<circle cx="318" cy="32" r="18" fill="#F2B705"/><circle cx="318" cy="32" r="25" fill="none" stroke="#E8711A" stroke-width="2" stroke-dasharray="4 4"/>`;
   const far = `<path class="sc-far" d="M0 92 L58 40 L102 68 L156 26 L218 74 L268 44 L330 80 L390 52 V120 H0z"/><path d="M0 92 L58 40 L102 68 L156 26 L218 74 L268 44 L330 80 L390 52" fill="none" stroke="#E9B6CF" stroke-width="2" stroke-dasharray="5 4"/>`;
   const S = {
@@ -1186,7 +1196,7 @@ function scene(city, night) {
 }
 function isNight(t) { const h = peru(t).h; return h >= 19 || h < 6; }
 function patch(n, color, big) {
-  return `<div class="patch${big ? ' big' : ''}" aria-hidden="true"><svg viewBox="0 0 58 58"><path d="M29 1 L41 13 L45 13 L45 17 L57 29 L45 41 L45 45 L41 45 L29 57 L17 45 L13 45 L13 41 L1 29 L13 17 L13 13 L17 13 Z" fill="${color}" stroke="#F2B705" stroke-width="2" stroke-dasharray="4 3"/></svg><b>${n}</b></div>`;
+  return `<div class="patch${big ? ' big' : ''}" aria-hidden="true"><svg viewBox="0 0 58 58"><path d="M29 1 L41 13 L45 13 L45 17 L57 29 L45 41 L45 45 L41 45 L29 57 L17 45 L13 45 L13 41 L1 29 L13 17 L13 13 L17 13 Z" fill="${color}" stroke="#F2B705" stroke-width="2" stroke-dasharray="4 3"/><text x="29" y="38.3" text-anchor="middle" class="patch-n">${n}</text></svg></div>`;
 }
 const PATCH_COLORS = ['#5B2A6E', '#2E7D4F', '#E8711A', '#2E7D4F'];
 const TOP = '<div class="stripes" aria-hidden="true"></div><div class="band" aria-hidden="true"></div>';
@@ -1645,6 +1655,7 @@ function viewDriver(k) {
 const TABS = [['today', 'Today', 'today'], ['schedule', 'Schedule', 'schedule'], ['flights', 'Flights', 'flight'], ['explore', 'Explore', 'explore'], ['tools', 'Tools', 'tools']];
 const main = document.getElementById('main');
 const tabbar = document.getElementById('tabbar');
+if (!document.querySelector('.statusbar')) { const sb = document.createElement('div'); sb.className = 'statusbar'; sb.setAttribute('aria-hidden', 'true'); document.body.prepend(sb); }
 tabbar.innerHTML = `<nav aria-label="Main">${TABS.map(([k, l, ic]) => `<a href="#/${k}" data-tab="${k}">${icon(ic)}<span>${l}</span></a>`).join('')}</nav>`;
 let lastRoute = '';
 function render(keepScroll) {
