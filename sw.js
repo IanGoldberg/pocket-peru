@@ -1,5 +1,5 @@
 /* Pocket Peru service worker: keeps the app working offline. */
-const VERSION = 'pocket-peru-v5';
+const VERSION = 'pocket-peru-v6';
 const CORE = ['./', 'index.html', 'manifest.json', 'apple-touch-icon.png', 'icon-192.png', 'icon-512.png', 'fonts/alfa-slab-one.woff2', 'fonts/atkinson-400.woff2', 'fonts/atkinson-700.woff2'];
 
 self.addEventListener('install', (e) => {
