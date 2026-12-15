@@ -508,9 +508,11 @@ const TRIP = {
 };
 
 const FLIGHTS = {
-  LA6106: { no: 'LA 6106', date: '2026-12-19', from: 'Chicago', fc: 'CHI', to: 'Atlanta', tc: 'ATL', dep: '09:30', depTz: -6, arr: '12:32', arrTz: -5, groups: ['chi'] },
+  LA6106: { no: 'DL 1247', date: '2026-12-19', from: 'Chicago', fc: 'CHI', to: 'Atlanta', tc: 'ATL', dep: '06:25', depTz: -6, arr: '09:28', arrTz: -5, groups: ['chi'],
+    note: 'Updated flight. Your printed itinerary lists LA 6106 at 9:30 AM, but Delta now has you on DL 1247 at 6:25 AM.' },
   LA7088: { no: 'LA 7088', date: '2026-12-19', from: 'Boston', fc: 'BOS', to: 'Atlanta', tc: 'ATL', dep: '08:00', depTz: -5, arr: '11:06', arrTz: -5, groups: ['bos'] },
-  LA6355: { no: 'LA 6355', date: '2026-12-19', from: 'Atlanta', fc: 'ATL', to: 'Lima', tc: 'LIM', dep: '14:30', depTz: -5, arr: '21:20', arrTz: -5, groups: ['chi', 'bos'] },
+  LA6355: { no: 'DL 151', date: '2026-12-19', from: 'Atlanta', fc: 'ATL', to: 'Lima', tc: 'LIM', dep: '14:30', depTz: -5, arr: '21:20', arrTz: -5, groups: ['chi', 'bos'],
+    note: 'Flown by Delta. Your printed itinerary calls this LA 6355. It is the same flight.' },
   LA6537: { no: 'LA 6537', date: '2026-12-19', from: 'New York', fc: 'NYC', to: 'Miami', tc: 'MIA', dep: '11:40', depTz: -5, arr: '14:55', arrTz: -5, groups: ['nyc'] },
   LA2695: { no: 'LA 2695', date: '2026-12-19', from: 'Miami', fc: 'MIA', to: 'Lima', tc: 'LIM', dep: '16:15', depTz: -5, arr: '22:00', arrTz: -5, groups: ['nyc'] },
   LA2077: { no: 'LA 2077', date: '2026-12-21', from: 'Lima', fc: 'LIM', to: 'Cusco', tc: 'CUZ', dep: '09:45', depTz: -5, arr: '11:10', arrTz: -5, groups: ['chi', 'bos', 'nyc'] },
