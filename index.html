@@ -1,0 +1,1733 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Pocket Peru</title>
+<meta name="description" content="Our Peru trip guide: schedule, flights, hotels and tips for Lima, the Sacred Valley, Machu Picchu and Cusco.">
+<meta name="theme-color" content="#5B2A6E">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Pocket Peru">
+<meta name="format-detection" content="telephone=no">
+<link rel="manifest" href="manifest.json">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="icon" type="image/png" sizes="192x192" href="icon-192.png">
+<link rel="preload" href="fonts/alfa-slab-one.woff2" as="font" type="font/woff2" crossorigin>
+<script>try{var t=JSON.parse(localStorage.getItem("pp_theme")||'"auto"');var d=t==="dark"||(t==="auto"&&matchMedia("(prefers-color-scheme: dark)").matches);document.documentElement.dataset.mode=d?"dark":"light";}catch(e){}</script>
+<style>
+@font-face { font-family: 'Alfa Slab One'; src: url(fonts/alfa-slab-one.woff2) format('woff2'); font-weight: 400; font-display: swap; }
+@font-face { font-family: 'Atkinson Hyperlegible Next'; src: url(fonts/atkinson-400.woff2) format('woff2'); font-weight: 400; font-display: swap; }
+@font-face { font-family: 'Atkinson Hyperlegible Next'; src: url(fonts/atkinson-700.woff2) format('woff2'); font-weight: 700; font-display: swap; }
+/* ===== Pocket Peru — Andean Weave =====
+   Undyed wool ground, cochineal magenta, chicha purple, Andean orange,
+   maize gold, terrace green. Woven stripe bands, stitched edges, diamond patches. */
+:root {
+  --wool: #F2E8D7;
+  --paper: #FFF8EC;
+  --paper-2: #F2E3C9;
+  --ink: #3B1F3F;
+  --ink-2: #6B4A5E;
+  --ink-3: #85687A;
+  --line: #E4D3B8;
+  --magenta: #C2185B;
+  --magenta-ink: #FFF4E2;
+  --magenta-soft: #FBE3EC;
+  --magenta-text: #A3154D;
+  --purple: #5B2A6E;
+  --purple-soft: #EDE0EF;
+  --orange: #E8711A;
+  --orange-soft: #FCE6D3;
+  --gold: #F2B705;
+  --gold-soft: #FCF0CC;
+  --gold-text: #8A5D00;
+  --green: #2E7D4F;
+  --green-soft: #DCEEE2;
+  --shadow: 0 2px 0 #D9C7A8;
+  --stitch: #D88BAE;
+  --texture: repeating-linear-gradient(0deg, rgba(110,70,30,.05) 0 1px, transparent 1px 4px), repeating-linear-gradient(90deg, rgba(110,70,30,.04) 0 1px, transparent 1px 4px);
+  --tab-h: 66px;
+  --display: 'Alfa Slab One', 'Rockwell', Georgia, serif;
+  --body: 'Atkinson Hyperlegible Next', 'Atkinson Hyperlegible', -apple-system, system-ui, sans-serif;
+  color-scheme: light;
+}
+html { font-size: 106.25%; -webkit-text-size-adjust: 100%; }
+html[data-size="2"] { font-size: 120%; }
+html[data-size="3"] { font-size: 135%; }
+
+* { box-sizing: border-box; }
+body {
+  margin: 0; background-color: var(--wool); background-image: var(--texture); color: var(--ink);
+  font-family: var(--body); line-height: 1.5;
+  -webkit-font-smoothing: antialiased; -webkit-tap-highlight-color: transparent;
+  padding-bottom: calc(var(--tab-h) + env(safe-area-inset-bottom) + 28px);
+}
+button, input { font: inherit; color: inherit; }
+a { color: inherit; }
+img, svg { display: block; }
+.wrap { max-width: 560px; margin: 0 auto; padding: 0 16px; }
+h1, h2, h3 { font-family: var(--display); font-weight: 400; margin: 0; line-height: 1.1; }
+h1 { font-size: 2rem; }
+h2 { font-size: 1.3rem; }
+h3 { font-size: 1.08rem; }
+p { margin: 0; }
+.muted { color: var(--ink-2); }
+.small { font-size: .9rem; }
+:focus-visible { outline: 3px solid var(--orange); outline-offset: 2px; border-radius: 4px; }
+
+/* ===== Woven pieces ===== */
+.stripes { height: calc(env(safe-area-inset-top) + 30px); background: linear-gradient(to top, #F2B705 0 4px, #2E7D4F 4px 10px, #E8711A 10px 14px, #C2185B 14px 22px, #F2B705 22px 25px, #5B2A6E 25px); }
+.band {
+  height: 14px; width: 100%; background-color: #2E7D4F;
+  background-image: linear-gradient(45deg, transparent 38%, #F2B705 38% 62%, transparent 62%), linear-gradient(-45deg, transparent 38%, #F2B705 38% 62%, transparent 62%);
+  background-size: 14px 14px;
+}
+.band.dark { background-color: #3B1F3F; }
+.rib { height: 8px; background: linear-gradient(90deg, #E8711A 0 25%, #F2B705 25% 50%, #2E7D4F 50% 75%, #5B2A6E 75%); }
+.rib.b { background: linear-gradient(90deg, #5B2A6E 0 25%, #C2185B 25% 50%, #F2B705 50% 75%, #E8711A 75%); }
+.rib.c { background: linear-gradient(90deg, #2E7D4F 0 25%, #E8711A 25% 50%, #C2185B 50% 75%, #F2B705 75%); }
+
+/* ===== Hero (Today) ===== */
+.hero { position: relative; }
+.hero .hero-text { max-width: 560px; margin: 0 auto; padding: 16px 20px 0; }
+.hero .toprow { display: flex; justify-content: space-between; align-items: center; gap: 10px; }
+.chip-day {
+  display: inline-flex; align-items: center; gap: 8px; background: #5B2A6E; color: #FBEFD9; font-weight: 700; font-size: .85rem;
+  padding: 4px 12px 4px 8px; border-radius: 4px; border: 2px dashed #E9B6CF; outline: 2px solid #5B2A6E;
+}
+.chip-day svg { width: 16px; height: 16px; }
+.hero .clock { font-size: .82rem; font-weight: 700; color: var(--ink-2); text-align: right; line-height: 1.25; }
+.hero .clock b { font-family: var(--display); font-weight: 400; color: var(--ink); font-size: 1rem; }
+.hero h1 { font-size: 2.05rem; margin-top: 10px; line-height: 1.05; }
+.hero .sub { margin-top: 4px; color: var(--ink-2); font-size: 1rem; }
+.hero svg.scene { width: 100%; height: auto; margin-top: 0; max-width: 560px; margin-left: auto; margin-right: auto; }
+.hero .ground { height: 6px; background: #3B1F3F; }
+.count-big { font-family: var(--display); font-size: 4rem; line-height: .95; margin-top: 12px; color: var(--magenta); }
+
+/* ===== Page header for inner pages ===== */
+.pagehead { padding: 0 0 14px; }
+.pagehead .wrap { display: flex; flex-direction: column; gap: 10px; padding-top: 12px; }
+.back {
+  display: inline-flex; align-items: center; gap: 4px; align-self: flex-start;
+  min-height: 44px; padding: 6px 14px 6px 8px; border-radius: 4px;
+  background: #5B2A6E; color: #FBEFD9; text-decoration: none; font-weight: 700; font-size: 1rem;
+}
+.back svg { width: 22px; height: 22px; }
+.pagehead h1 { font-size: 1.95rem; }
+.pagehead .meta { color: var(--ink-2); font-size: .98rem; }
+.tabtitle { padding: 18px 0 4px; }
+.tabtitle h1 { font-size: 2.2rem; }
+.tabtitle p { margin-top: 6px; color: var(--ink-2); }
+
+/* ===== Sections & cards ===== */
+.section { margin-top: 24px; }
+.section > h2 { margin-bottom: 12px; }
+.card { background: var(--paper); border-radius: 6px; box-shadow: var(--shadow); padding: 16px; }
+.card + .card { margin-top: 12px; }
+.stack > * + * { margin-top: 12px; }
+
+/* Up-next card: stitched */
+.next {
+  display: grid; grid-template-columns: 96px minmax(0, 1fr); overflow: hidden; margin: 5px;
+  background: var(--paper); border: 2px dashed var(--stitch); outline: 3px solid var(--magenta); outline-offset: 2px;
+  border-radius: 6px; text-decoration: none;
+}
+.next .when {
+  background-color: #C2185B; color: #FFF4E2; padding: 14px 8px; display: flex; flex-direction: column; justify-content: center; align-items: center; text-align: center;
+  background-image: radial-gradient(circle, rgba(242,183,5,.4) 0 2px, transparent 3px); background-size: 14px 14px;
+}
+.next .when b { font-family: var(--display); font-weight: 400; font-size: 1.65rem; line-height: 1; }
+.next .when span { font-size: .8rem; font-weight: 700; margin-top: 5px; line-height: 1.2; }
+.next .when svg { width: 34px; height: 34px; }
+.next .what { padding: 14px; }
+.next .label { font-size: .85rem; color: var(--magenta-text); font-weight: 700; }
+.next h3 { font-size: 1.22rem; margin-top: 2px; }
+.next p { margin-top: 5px; color: var(--ink-2); font-size: .95rem; }
+.next .countdown { margin-top: 10px; display: inline-flex; align-items: center; gap: 6px; background: var(--magenta-soft); color: var(--magenta-text); padding: 4px 10px; border-radius: 999px; font-weight: 700; font-size: .88rem; }
+.next .countdown svg { width: 16px; height: 16px; }
+
+/* Timeline: a stitched thread */
+.timeline { list-style: none; margin: 0; padding: 0; position: relative; }
+.timeline li { display: grid; grid-template-columns: 4.4rem 34px 1fr; gap: 0 10px; position: relative; padding-bottom: 18px; }
+.timeline li::before { content: ''; position: absolute; left: calc(4.4rem + 10px + 16px); top: 36px; bottom: 2px; border-left: 2px dashed var(--line); }
+.timeline li:last-child::before { display: none; }
+.timeline .t { font-family: var(--display); font-size: .95rem; text-align: right; padding-top: 6px; line-height: 1.15; }
+.timeline .dot { width: 34px; height: 34px; display: grid; place-items: center; background: var(--paper-2); color: var(--ink-2); z-index: 1; clip-path: polygon(50% 0, 100% 50%, 50% 100%, 0 50%); }
+.timeline .dot svg { width: 16px; height: 16px; }
+.timeline .body h3 { font-size: 1.04rem; padding-top: 5px; }
+.timeline .body p { color: var(--ink-2); font-size: .95rem; margin-top: 3px; }
+.timeline li.past { opacity: .5; }
+.timeline li.current .dot { box-shadow: none; outline: none; background: #F2B705 !important; color: #3B1F3F !important; }
+.timeline.notimes li { grid-template-columns: 34px 1fr; }
+.timeline.notimes .t { display: none; }
+.timeline.notimes li::before { left: 16px; }
+.tl-note { font-size: .88rem; color: var(--ink-3); margin: -2px 0 14px; }
+.k-flight .dot { background: var(--purple-soft); color: var(--purple); }
+.k-tour .dot { background: var(--magenta-soft); color: var(--magenta-text); }
+.k-train .dot, .k-hotel .dot { background: var(--green-soft); color: var(--green); }
+.k-meal .dot { background: var(--gold-soft); color: var(--gold-text); }
+.k-note .dot { background: var(--orange-soft); color: var(--orange); }
+.k-free .dot { background: var(--orange-soft); color: var(--orange); }
+.k-transfer .dot { background: var(--paper-2); color: var(--ink-2); }
+.tag { display: inline-block; font-size: .78rem; font-weight: 700; padding: 2px 8px; border-radius: 999px; background: var(--purple-soft); color: var(--purple); margin: 6px 6px 0 0; }
+.flag { display: block; margin-top: 8px; font-size: .88rem; background: var(--gold-soft); border: 1.5px dashed #E2B53A; border-radius: 4px; padding: 8px 10px; color: var(--ink); }
+
+/* Buttons */
+.btn {
+  display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+  min-height: 48px; padding: 10px 16px; border-radius: 4px; border: 0;
+  background: var(--paper-2); color: var(--ink); font-weight: 700; text-decoration: none; cursor: pointer;
+}
+.btn svg { width: 20px; height: 20px; }
+.btn.primary { background: #5B2A6E; color: #FBEFD9; box-shadow: 0 3px 0 #3B1F3F; }
+.btn.wide { width: 100%; }
+.actions { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; margin-top: 12px; }
+.actions .btn { flex-direction: column; gap: 4px; font-size: .85rem; padding: 10px 6px; min-height: 64px; }
+
+/* Hotel card */
+.hotel { padding: 0; overflow: hidden; }
+.hotel > .in { padding: 12px 16px 16px; }
+.hotel .where { font-size: .85rem; color: var(--green); font-weight: 700; }
+.hotel h3 { font-size: 1.2rem; margin-top: 2px; }
+.hotel .addr { margin-top: 5px; color: var(--ink-2); font-size: .95rem; }
+
+/* Tiles row on Today */
+.pair { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+.tile { background: var(--paper); border-radius: 6px; box-shadow: var(--shadow); text-decoration: none; display: block; overflow: hidden; }
+.tile .in { padding: 10px 12px 12px; }
+.tile .lab { font-size: .85rem; color: var(--ink-2); font-weight: 700; }
+.tile .big { font-family: var(--display); font-size: 1.75rem; line-height: 1.1; margin-top: 4px; display: flex; align-items: center; gap: 8px; }
+.tile .big svg { width: 28px; height: 28px; }
+.tile .sm { font-size: .85rem; color: var(--ink-2); margin-top: 3px; }
+
+/* Diamond day patch */
+.patch { position: relative; width: 58px; height: 58px; display: grid; place-items: center; flex-shrink: 0; }
+.patch svg { position: absolute; inset: 0; width: 100%; height: 100%; }
+.patch b { position: relative; font-family: var(--display); font-weight: 400; font-size: 1.35rem; color: #FFF4E2; line-height: 1; }
+.patch.big { width: 76px; height: 76px; }
+.patch.big b { font-size: 1.8rem; }
+
+/* Day list (Schedule) */
+.days { list-style: none; padding: 0; margin: 0; }
+.days li + li { margin-top: 10px; }
+.dayrow { display: grid; grid-template-columns: 58px 1fr 22px; gap: 12px; align-items: center; background: var(--paper); border-radius: 6px; box-shadow: var(--shadow); padding: 10px 12px; text-decoration: none; border: 3px solid transparent; }
+.dayrow .chev { color: var(--ink-3); width: 22px; height: 22px; }
+.dayrow .date { font-size: .86rem; color: var(--ink-2); font-weight: 700; }
+.dayrow h3 { font-size: 1.08rem; margin-top: 1px; }
+.dayrow .sleep { font-size: .86rem; color: var(--ink-3); margin-top: 2px; }
+.dayrow.today { border-color: var(--magenta); }
+.dayrow.today .date { color: var(--magenta-text); }
+.dayrow.done { opacity: .6; }
+.holiday { display: inline-block; font-size: .76rem; font-weight: 700; color: var(--green); background: var(--green-soft); padding: 1px 8px; border-radius: 999px; margin-left: 6px; vertical-align: 1px; }
+
+/* Day page header */
+.dayhead { display: grid; grid-template-columns: 76px 1fr; gap: 14px; align-items: center; }
+.meals { display: flex; flex-wrap: wrap; gap: 8px; }
+.meal { display: inline-flex; align-items: center; gap: 6px; font-weight: 700; font-size: .9rem; padding: 6px 12px; border-radius: 999px; background: var(--green-soft); color: var(--green); }
+.meal.off { background: var(--paper-2); color: var(--ink-2); font-weight: 400; }
+.meal svg { width: 16px; height: 16px; }
+.list { margin: 0; padding: 0; list-style: none; }
+.list li { position: relative; padding-left: 24px; }
+.list li + li { margin-top: 10px; }
+.list li::before { content: ''; position: absolute; left: 3px; top: .45em; width: 11px; height: 11px; background: var(--orange); clip-path: polygon(50% 0, 100% 50%, 50% 100%, 0 50%); }
+.list li:nth-child(3n+2)::before { background: var(--magenta); }
+.list li:nth-child(3n)::before { background: var(--green); }
+.pager { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+.pager .btn { min-height: 56px; }
+
+/* Boarding pass */
+.pass { background: var(--paper); border-radius: 6px; box-shadow: var(--shadow); overflow: hidden; position: relative; }
+.pass .top { display: flex; justify-content: space-between; align-items: center; gap: 10px; padding: 10px 14px; background: #5B2A6E; color: #FBEFD9; font-weight: 700; font-size: .92rem; }
+.pass .top .no { font-family: var(--display); font-weight: 400; font-size: 1.1rem; }
+.pass .route { display: grid; grid-template-columns: 1fr auto 1fr; align-items: center; padding: 14px 16px 4px; gap: 8px; }
+.pass .code { font-family: var(--display); font-size: 2.2rem; line-height: 1; }
+.pass .city { font-size: .88rem; color: var(--ink-2); margin-top: 3px; }
+.pass .end { text-align: right; }
+.pass .mid { color: var(--magenta); }
+.pass .mid svg { width: 26px; height: 26px; }
+.pass .tear { border-top: 2px dashed var(--line); margin: 12px 0 0; position: relative; }
+.pass .tear::before, .pass .tear::after { content: ''; position: absolute; top: -12px; width: 22px; height: 22px; border-radius: 50%; background: var(--wool); }
+.pass .tear::before { left: -11px; } .pass .tear::after { right: -11px; }
+.pass .times { display: grid; grid-template-columns: 1fr 1fr; padding: 12px 16px 14px; gap: 10px; }
+.pass .times .lab { font-size: .8rem; color: var(--ink-3); font-weight: 700; }
+.pass .times b { font-family: var(--display); font-weight: 400; font-size: 1.3rem; display: block; line-height: 1.15; }
+.pass .times .end { text-align: right; }
+.pass .note { margin: 0 16px 16px; }
+.layover { display: flex; align-items: center; gap: 8px; justify-content: center; color: var(--ink-2); font-size: .9rem; font-weight: 700; padding: 10px 0; }
+.layover svg { width: 18px; height: 18px; }
+.gapday { text-align: center; color: var(--ink-3); font-size: .85rem; padding: 14px 0 8px; }
+
+/* Segmented control */
+.seg { display: grid; grid-template-columns: repeat(3, 1fr); gap: 6px; background: var(--paper-2); padding: 5px; border-radius: 6px; }
+.seg button { border: 0; background: transparent; border-radius: 4px; min-height: 46px; font-weight: 700; cursor: pointer; color: var(--ink-2); }
+.seg button[aria-pressed="true"] { background: #5B2A6E; color: #FBEFD9; box-shadow: 0 2px 0 #3B1F3F; }
+
+/* Explore */
+.placerow { display: grid; grid-template-columns: 64px 1fr 22px; gap: 14px; align-items: center; text-decoration: none; background: var(--paper); border-radius: 6px; box-shadow: var(--shadow); padding: 10px; }
+.placerow + .placerow { margin-top: 10px; }
+.placerow .ic { width: 64px; height: 64px; border-radius: 4px; overflow: hidden; }
+.placerow .ic svg { width: 64px; height: 64px; }
+.placerow h3 { font-size: 1.15rem; }
+.placerow p { font-size: .88rem; color: var(--ink-2); margin-top: 2px; }
+.placerow .chev { width: 22px; height: 22px; color: var(--ink-3); }
+.sees { list-style: none; padding: 0; margin: 0; }
+.sees li { padding: 12px 0; border-top: 1.5px dashed var(--line); }
+.sees li:first-child { border-top: 0; padding-top: 0; }
+.sees b { display: block; }
+.sees span { color: var(--ink-2); font-size: .95rem; }
+
+/* Passport */
+.passport-cover { background-color: #C2185B; color: #FFF4E2; border-radius: 6px; padding: 16px 18px; display: grid; grid-template-columns: 1fr auto; gap: 12px; align-items: center; text-decoration: none; border: 2px dashed #F3A9C6; outline: 3px solid #C2185B; outline-offset: 2px; margin: 5px; }
+.passport-cover h3 { font-size: 1.2rem; }
+.passport-cover p { opacity: .95; font-size: .92rem; margin-top: 4px; }
+.passport-cover .count { font-family: var(--display); font-size: 2rem; text-align: right; line-height: 1; }
+.passport-cover .count small { display: block; font-family: var(--body); font-size: .75rem; font-weight: 700; }
+.meter { height: 12px; border-radius: 999px; background: var(--paper-2); overflow: hidden; margin-top: 10px; }
+.meter i { display: block; height: 100%; border-radius: 999px; background: linear-gradient(90deg, #E8711A, #F2B705); }
+.stamps { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; }
+.stamp { border: 0; background: var(--paper); border-radius: 6px; box-shadow: var(--shadow); padding: 12px 6px 10px; cursor: pointer; display: flex; flex-direction: column; align-items: center; gap: 8px; min-height: 120px; }
+.stamp .ring { width: 66px; height: 66px; border-radius: 50%; border: 2.5px dashed var(--line); display: grid; place-items: center; font-size: 30px; filter: grayscale(1); opacity: .45; transition: transform .25s ease; }
+.stamp .lbl { font-size: .82rem; font-weight: 700; text-align: center; line-height: 1.2; color: var(--ink-2); }
+.stamp[aria-pressed="true"] .ring { border: 3px double var(--magenta); filter: none; opacity: 1; background: var(--magenta-soft); transform: rotate(var(--r, -8deg)); }
+.stamp[aria-pressed="true"] .lbl { color: var(--magenta-text); }
+.stamp.just .ring { animation: thunk .35s ease-out; }
+@keyframes thunk { 0% { transform: scale(1.5) rotate(0); opacity: .2; } 70% { transform: scale(.94) rotate(var(--r, -8deg)); } 100% { transform: scale(1) rotate(var(--r, -8deg)); } }
+@media (prefers-reduced-motion: reduce) { .stamp.just .ring { animation: none; } }
+
+/* Tools grid */
+.tools { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+.tool { background: var(--paper); border-radius: 6px; box-shadow: var(--shadow); text-decoration: none; display: flex; flex-direction: column; min-height: 124px; overflow: hidden; }
+.tool .in { padding: 12px 14px 14px; display: flex; flex-direction: column; gap: 8px; }
+.tool .ti { width: 42px; height: 42px; display: grid; place-items: center; clip-path: polygon(50% 0, 100% 50%, 50% 100%, 0 50%); }
+.tool .ti svg { width: 20px; height: 20px; }
+.tool b { font-family: var(--display); font-weight: 400; font-size: 1.05rem; line-height: 1.2; }
+.tool span { font-size: .84rem; color: var(--ink-2); line-height: 1.3; }
+.c-crimson { background: var(--magenta-soft); color: var(--magenta-text); }
+.c-gold { background: var(--gold-soft); color: var(--gold-text); }
+.c-jade { background: var(--green-soft); color: var(--green); }
+.c-indigo { background: var(--purple-soft); color: var(--purple); }
+.c-orange { background: var(--orange-soft); color: var(--orange); }
+
+/* Money */
+.converter label { display: block; font-weight: 700; font-size: .9rem; color: var(--ink-2); }
+.converter .field { display: flex; align-items: center; gap: 8px; background: var(--paper-2); border-radius: 4px; padding: 6px 14px; margin-top: 6px; border: 2px dashed var(--line); }
+.converter .field span { font-family: var(--display); font-size: 1.5rem; color: var(--ink-3); }
+.converter input { border: 0; background: transparent; width: 100%; font-family: var(--display); font-size: 2rem; padding: 6px 0; outline: none; min-width: 0; }
+.converter .result { margin-top: 14px; font-family: var(--display); font-size: 2.2rem; line-height: 1.1; color: var(--green); }
+.converter .swap { margin-top: 14px; }
+.chips { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 12px; }
+.chip { border: 0; background: var(--paper-2); border-radius: 999px; padding: 8px 14px; font-weight: 700; min-height: 42px; cursor: pointer; }
+.rows { width: 100%; border-collapse: collapse; }
+.rows th, .rows td { text-align: left; padding: 10px 0; border-top: 1.5px dashed var(--line); vertical-align: top; font-size: .95rem; }
+.rows tr:first-child th, .rows tr:first-child td { border-top: 0; }
+.rows th { width: 38%; padding-right: 12px; font-weight: 700; }
+
+/* Phrases */
+.phrase { display: grid; grid-template-columns: 1fr 52px; gap: 10px; align-items: center; padding: 12px 0; border-top: 1.5px dashed var(--line); }
+.phrase:first-of-type { border-top: 0; }
+.phrase .en { font-size: .88rem; color: var(--ink-2); }
+.phrase .es { font-size: 1.2rem; font-weight: 700; line-height: 1.25; margin-top: 2px; }
+.phrase .say { font-size: .85rem; color: var(--ink-3); margin-top: 2px; font-style: italic; }
+.speak { width: 52px; height: 52px; border-radius: 4px; border: 0; background: var(--magenta-soft); color: var(--magenta-text); display: grid; place-items: center; cursor: pointer; }
+.speak svg { width: 24px; height: 24px; }
+
+/* Packing */
+.check { display: grid; grid-template-columns: 34px 1fr; gap: 12px; align-items: center; padding: 10px 0; border-top: 1.5px dashed var(--line); cursor: pointer; }
+.check:first-of-type { border-top: 0; }
+.check input { position: absolute; opacity: 0; pointer-events: none; }
+.check .box { width: 34px; height: 34px; border-radius: 4px; border: 2.5px solid var(--line); display: grid; place-items: center; color: transparent; }
+.check .box svg { width: 22px; height: 22px; }
+.check input:checked + .box { background: var(--green); border-color: var(--green); color: #fff; }
+.check input:checked ~ span { color: var(--ink-3); text-decoration: line-through; }
+.check input:focus-visible + .box { outline: 3px solid var(--orange); outline-offset: 2px; }
+
+/* Weather */
+.wx-city { display: flex; justify-content: space-between; align-items: center; }
+.wx-now { display: flex; align-items: center; gap: 8px; font-family: var(--display); font-size: 1.8rem; }
+.wx-now svg { width: 34px; height: 34px; }
+.wx-days { margin-top: 12px; }
+.wx-day { display: grid; grid-template-columns: 1fr 30px 5.5rem; gap: 10px; align-items: center; padding: 8px 0; border-top: 1.5px dashed var(--line); font-size: .95rem; }
+.wx-day svg { width: 26px; height: 26px; }
+.wx-day .hl { text-align: right; font-weight: 700; }
+.wx-day .rain { display: block; font-size: .78rem; color: var(--purple); font-weight: 700; }
+.wx-sun { color: var(--orange); } .wx-cloud { color: var(--ink-3); } .wx-rain { color: var(--purple); }
+
+/* Altitude chart */
+.alt-chart { width: 100%; height: auto; overflow: visible; }
+.alt-chart text { font-family: var(--body); fill: var(--ink-2); font-size: 11px; }
+.alt-chart .ax { stroke: var(--line); stroke-width: 1; stroke-dasharray: 3 3; }
+.alt-chart .bar { fill: var(--green); }
+.alt-chart .bar.sel { fill: var(--magenta); }
+.alt-chart .pk { fill: var(--gold); stroke: var(--paper); stroke-width: 2; }
+.alt-chart .hit { fill: transparent; cursor: pointer; }
+.alt-key { display: flex; gap: 16px; font-size: .85rem; color: var(--ink-2); margin-bottom: 8px; }
+.alt-key i { display: inline-block; width: 12px; height: 12px; border-radius: 3px; background: var(--green); margin-right: 6px; vertical-align: -1px; }
+.alt-key i.p { background: var(--gold); border-radius: 50%; }
+.alt-read { margin-top: 10px; background: var(--paper-2); border-radius: 4px; padding: 10px 12px; font-size: .95rem; min-height: 3.2em; }
+
+/* Emergency */
+.sos { display: grid; grid-template-columns: 1fr auto; gap: 10px; align-items: center; padding: 12px 0; border-top: 1.5px dashed var(--line); }
+.sos:first-of-type { border-top: 0; }
+.sos b { display: block; }
+.sos span { color: var(--ink-2); font-size: .95rem; }
+.sos .btn { min-height: 46px; padding: 8px 14px; }
+.sos .btn.call { background: #C2185B; color: #FFF4E2; }
+
+/* Notice cards */
+.notice { border-radius: 6px; padding: 16px; background: var(--gold-soft); border: 2px dashed #E2B53A; }
+.notice h3 { font-size: 1.1rem; }
+.notice p { margin-top: 6px; font-size: .95rem; }
+.notice .seg { background: var(--paper); margin-top: 12px; }
+.x { float: right; border: 0; background: transparent; min-width: 44px; min-height: 44px; margin: -10px -10px 0 0; cursor: pointer; color: var(--ink-2); }
+.x svg { width: 22px; height: 22px; margin: auto; }
+
+/* Glance strip */
+.glance { display: grid; grid-template-columns: repeat(5, 1fr); gap: 6px; }
+.glance a { text-decoration: none; text-align: center; background: var(--paper); border-radius: 4px; box-shadow: var(--shadow); padding: 8px 2px; }
+.glance b { display: block; font-family: var(--display); font-weight: 400; font-size: 1.2rem; }
+.glance span { font-size: .72rem; color: var(--ink-2); line-height: 1.15; display: block; }
+
+/* Driver screen */
+.driver { position: fixed; inset: 0; z-index: 50; background: #FFF8EC; color: #3B1F3F; display: flex; flex-direction: column; padding: 0 22px calc(env(safe-area-inset-bottom) + 22px); overflow: auto; }
+.driver .stripes, .driver .band { margin: 0 -22px; width: auto; }
+.driver .please { font-size: 1.5rem; font-weight: 700; color: #C2185B; margin-top: 24px; }
+.driver .dest { font-family: var(--display); font-size: 2.4rem; line-height: 1.1; margin-top: 10px; white-space: pre-line; }
+.driver .dest-addr { font-size: 1.6rem; font-weight: 700; line-height: 1.25; margin-top: 12px; white-space: pre-line; }
+.driver .en { margin-top: 26px; color: #6B4A5E; font-size: 1rem; }
+.driver .btn { margin-top: auto; background: #5B2A6E; color: #FBEFD9; min-height: 56px; font-size: 1.1rem; }
+
+/* Settings */
+.setting + .setting { margin-top: 22px; }
+.setting h3 { margin-bottom: 8px; }
+.setting p { font-size: .9rem; color: var(--ink-2); margin-top: 6px; }
+
+/* Tab bar */
+.tabbar { position: fixed; left: 0; right: 0; bottom: 0; z-index: 20; background: var(--paper); padding-bottom: env(safe-area-inset-bottom); }
+.tabbar::before { content: ''; display: block; height: 6px; background: linear-gradient(90deg, #C2185B 0 20%, #E8711A 20% 40%, #F2B705 40% 60%, #2E7D4F 60% 80%, #5B2A6E 80%); }
+.tabbar nav { max-width: 560px; margin: 0 auto; display: grid; grid-template-columns: repeat(5, 1fr); }
+.tabbar a { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 3px; height: 60px; text-decoration: none; color: var(--ink-3); font-size: .78rem; font-weight: 700; }
+.tabbar a svg { width: 26px; height: 26px; }
+.tabbar a[aria-current="page"] { color: var(--magenta-text); }
+.tabbar a[aria-current="page"] svg { color: var(--magenta); }
+
+.foot { text-align: center; color: var(--ink-3); font-size: .82rem; margin-top: 34px; }
+.sc-far { fill: #5B2A6E; }
+
+/* ===== Dark mode: warm dark wool, multicolor thread ===== */
+html[data-mode="dark"] {
+  --wool: #1D1713; --paper: #2A221C; --paper-2: #372C24; --ink: #F6ECDD; --ink-2: #D9C8B4; --ink-3: #AE9A88; --line: #4A3C31;
+  --magenta: #F0679A; --magenta-ink: #2A0B18; --magenta-soft: #4A2130; --magenta-text: #F58DB5;
+  --purple: #62C6BE; --purple-soft: #17393A; --orange: #F59A55; --orange-soft: #4A2E1A;
+  --gold: #F5C63A; --gold-soft: #41331A; --gold-text: #F5C63A; --green: #74C793; --green-soft: #1D3626;
+  --shadow: 0 2px 0 #0E0A08; --stitch: #8A5A3C;
+  --texture: repeating-linear-gradient(0deg, rgba(240,103,154,.05) 0 1px, transparent 1px 6px), repeating-linear-gradient(90deg, rgba(245,198,58,.045) 0 1px, transparent 1px 6px), repeating-linear-gradient(45deg, rgba(255,255,255,.02) 0 2px, transparent 2px 9px);
+  --weave-grad: linear-gradient(100deg, #A3174F, #C2561C 70%, #D88A12);
+  --title-grad: linear-gradient(90deg, #F5C63A, #F59A55 40%, #F0679A 80%);
+  color-scheme: dark;
+}
+html[data-mode="dark"] body { background-image: radial-gradient(ellipse 120% 50% at 50% -8%, rgba(232,113,26,.16), transparent 70%), var(--texture); }
+html[data-mode="dark"] .stripes { background: linear-gradient(to top, #F5C63A 0 4px, #2E7D4F 4px 10px, #E8711A 10px 14px, #C2185B 14px 22px, #F5C63A 22px 25px, #3A2318 25px); }
+html[data-mode="dark"] .card, html[data-mode="dark"] .tile, html[data-mode="dark"] .tool, html[data-mode="dark"] .dayrow,
+html[data-mode="dark"] .placerow, html[data-mode="dark"] .pass, html[data-mode="dark"] .stamp, html[data-mode="dark"] .glance a {
+  background-image: repeating-linear-gradient(0deg, rgba(255,255,255,.022) 0 1px, transparent 1px 3px), linear-gradient(160deg, rgba(245,154,85,.06), transparent 55%);
+  box-shadow: 0 2px 0 #0E0A08, inset 0 0 0 1px rgba(245,198,58,.10);
+}
+html[data-mode="dark"] .dayrow.today { box-shadow: 0 2px 0 #0E0A08; }
+html[data-mode="dark"] .hero h1, html[data-mode="dark"] .tabtitle h1, html[data-mode="dark"] .pagehead h1, html[data-mode="dark"] .count-big {
+  background: var(--title-grad); -webkit-background-clip: text; background-clip: text; color: transparent;
+}
+html[data-mode="dark"] .back, html[data-mode="dark"] .btn.primary, html[data-mode="dark"] .seg button[aria-pressed="true"], html[data-mode="dark"] .pass .top {
+  background: var(--weave-grad); color: #FFF4E2; box-shadow: 0 2px 0 #0E0A08;
+}
+html[data-mode="dark"] .chip-day { background: var(--weave-grad); border-color: rgba(255,230,160,.6); outline-color: #A3174F; }
+html[data-mode="dark"] .notice { background: #2E2416; border-color: #8C6A1E; }
+html[data-mode="dark"] .notice .seg { background: #1D1713; }
+html[data-mode="dark"] .sc-far { fill: #5C3A2C; }
+html[data-mode="dark"] .hero .ground { background: #0E0A08; }
+html[data-mode="dark"] .next { background: var(--paper); }
+html[data-mode="dark"] .tabbar { background: #241D18; }
+
+/* Woven underline on section headings (both modes) */
+.section > h2::after { content: ''; display: block; width: 54px; height: 5px; margin-top: 7px; border-radius: 1px; background: linear-gradient(90deg, #C2185B 0 33%, #E8711A 33% 66%, #F2B705 66%); }
+html[data-mode="dark"] .patch svg path[fill="#5B2A6E"] { fill: #2A8C85; }
+html[data-mode="dark"] .tabbar::before { background: linear-gradient(90deg, #C2185B 0 20%, #E8711A 20% 40%, #F2B705 40% 60%, #2E7D4F 60% 80%, #2A8C85 80%); }
+html[data-mode="dark"] .rib { background: linear-gradient(90deg, #E8711A 0 25%, #F2B705 25% 50%, #2E7D4F 50% 75%, #2A8C85 75%); }
+html[data-mode="dark"] .rib.b { background: linear-gradient(90deg, #2A8C85 0 25%, #C2185B 25% 50%, #F2B705 50% 75%, #E8711A 75%); }
+
+</style>
+</head>
+<body>
+<main id="main"></main>
+<div class="tabbar" id="tabbar"></div>
+<noscript><p style="padding:24px">Pocket Peru needs JavaScript turned on in Safari.</p></noscript>
+<script>
+/* ===== Pocket Peru — trip data =====
+   All times are local to where the event happens.
+   tz = UTC offset in hours (Peru, Boston, New York, Atlanta, Miami = -5 in December; Chicago = -6).
+*/
+const TRIP = {
+  start: '2026-12-19',
+  end: '2026-12-28',
+  groups: {
+    chi: { name: 'Chicago', code: 'CHI' },
+    bos: { name: 'Boston', code: 'BOS' },
+    nyc: { name: 'New York', code: 'NYC' }
+  }
+};
+
+const FLIGHTS = {
+  LA6106: { no: 'LA 6106', date: '2026-12-19', from: 'Chicago', fc: 'CHI', to: 'Atlanta', tc: 'ATL', dep: '09:30', depTz: -6, arr: '12:32', arrTz: -5, groups: ['chi'] },
+  LA7088: { no: 'LA 7088', date: '2026-12-19', from: 'Boston', fc: 'BOS', to: 'Atlanta', tc: 'ATL', dep: '08:00', depTz: -5, arr: '11:06', arrTz: -5, groups: ['bos'] },
+  LA6355: { no: 'LA 6355', date: '2026-12-19', from: 'Atlanta', fc: 'ATL', to: 'Lima', tc: 'LIM', dep: '14:30', depTz: -5, arr: '21:20', arrTz: -5, groups: ['chi', 'bos'] },
+  LA6537: { no: 'LA 6537', date: '2026-12-19', from: 'New York', fc: 'NYC', to: 'Miami', tc: 'MIA', dep: '11:40', depTz: -5, arr: '14:55', arrTz: -5, groups: ['nyc'] },
+  LA2695: { no: 'LA 2695', date: '2026-12-19', from: 'Miami', fc: 'MIA', to: 'Lima', tc: 'LIM', dep: '16:15', depTz: -5, arr: '22:00', arrTz: -5, groups: ['nyc'] },
+  LA2077: { no: 'LA 2077', date: '2026-12-21', from: 'Lima', fc: 'LIM', to: 'Cusco', tc: 'CUZ', dep: '09:45', depTz: -5, arr: '11:10', arrTz: -5, groups: ['chi', 'bos', 'nyc'] },
+  LA2121: { no: 'LA 2121', date: '2026-12-27', from: 'Cusco', fc: 'CUZ', to: 'Lima', tc: 'LIM', dep: '18:00', depTz: -5, arr: '19:35', arrTz: -5, groups: ['chi', 'bos', 'nyc'],
+    note: 'Updated time. Your printed itinerary lists LA 2026 at 6:10 PM, but the tickets show LA 2121 at 6:00 PM.' },
+  LA2468: { no: 'LA 2468', date: '2026-12-28', from: 'Lima', fc: 'LIM', to: 'New York', tc: 'NYC', dep: '00:05', depTz: -5, arr: '08:15', arrTz: -5, groups: ['chi', 'bos', 'nyc'],
+    note: 'Leaves 5 minutes after midnight, so it is dated Monday Dec 28, but you board on Sunday night.' },
+  LA6639: { no: 'LA 6639', date: '2026-12-28', from: 'New York', fc: 'NYC', to: 'Boston', tc: 'BOS', dep: '09:59', depTz: -5, arr: '11:19', arrTz: -5, groups: ['bos'] },
+  LA6549: { no: 'LA 6549', date: '2026-12-28', from: 'New York', fc: 'NYC', to: 'Chicago', tc: 'CHI', dep: '10:50', depTz: -5, arr: '12:36', arrTz: -6, groups: ['chi'] }
+};
+
+const HOTELS = {
+  pullman: {
+    name: 'Pullman Lima Miraflores', short: 'Pullman Lima', city: 'Lima', place: 'lima', nights: 'Dec 19 to 21',
+    address: 'Calle Juan Fanning 515–525, Miraflores, Lima 15074',
+    phone: '+5113131430', phoneShow: '+51 1 313 1430',
+    maps: 'Pullman Lima Miraflores, Calle Juan Fanning 515, Miraflores, Lima, Peru',
+    blurb: 'A modern hotel in Miraflores, a few blocks from the clifftop walk above the Pacific. Rooftop pool and bar.',
+    driver: 'Hotel Pullman Lima Miraflores\nCalle Juan Fanning 515\nMiraflores, Lima'
+  },
+  hacienda: {
+    name: 'Inkaterra Hacienda Urubamba', short: 'Inkaterra Hacienda', city: 'Sacred Valley', place: 'valley', nights: 'Dec 21 to 23',
+    address: 'Km 63, Cusco–Urubamba–Pisac–Calca Highway, Sacred Valley 08670',
+    phone: '+5116100400', phoneShow: '+51 1 610 0400',
+    maps: 'Inkaterra Hacienda Urubamba, Urubamba, Peru',
+    blurb: 'A hacienda-style lodge in the middle of the Sacred Valley, with wide views of the mountains.',
+    driver: 'Hotel Inkaterra Hacienda Urubamba\nKm 63, carretera Cusco–Urubamba–Pisac–Calca\nValle Sagrado'
+  },
+  mapi: {
+    name: 'El MaPi by Inkaterra', short: 'El MaPi', city: 'Aguas Calientes', place: 'machu', nights: 'Dec 23 to 25',
+    address: 'Av. Pachacútec 109, Aguas Calientes (Machu Picchu Pueblo) 08681',
+    phone: '+5116100400', phoneShow: '+51 1 610 0400',
+    maps: 'El MaPi by Inkaterra, Avenida Pachacutec 109, Aguas Calientes, Peru',
+    blurb: 'A simple, stylish hotel a few steps from the town center. Machu Picchu buses leave from the bottom of town.',
+    driver: 'Hotel El MaPi by Inkaterra\nAv. Pachacútec 109\nMachu Picchu Pueblo'
+  },
+  aranwa: {
+    name: 'Aranwa Cusco Boutique Hotel', short: 'Aranwa Cusco', city: 'Cusco', place: 'cusco', nights: 'Dec 25 to 27',
+    address: 'Calle San Juan de Dios 255, Cusco 08000',
+    phone: '+5112070440', phoneShow: '+51 1 207 0440',
+    maps: 'Aranwa Cusco Boutique Hotel, Calle San Juan de Dios 255, Cusco, Peru',
+    blurb: 'A 16th-century colonial mansion full of old paintings, about a 5-minute walk from the Plaza de Armas.',
+    driver: 'Hotel Aranwa Cusco Boutique\nCalle San Juan de Dios 255\nCusco'
+  }
+};
+
+/* Weather points */
+const CITIES = {
+  lima:   { name: 'Lima', lat: -12.1219, lon: -77.0297 },
+  valley: { name: 'Sacred Valley', lat: -13.3048, lon: -72.1157 },
+  machu:  { name: 'Aguas Calientes', lat: -13.1547, lon: -72.5254 },
+  cusco:  { name: 'Cusco', lat: -13.5170, lon: -71.9785 }
+};
+
+/* Event kinds: flight, tour, transfer, train, hotel, meal, free, note
+   time: 'HH:MM' local Peru time, or null when your guide will confirm it. */
+const DAYS = [
+  {
+    n: 1, date: '2026-12-19', title: 'Travel day to Lima', city: 'lima', hotel: 'pullman',
+    meals: [], scene: 'coast',
+    summary: 'Everyone flies in from Chicago, Boston and New York and meets up in Lima tonight.',
+    events: [
+      { flight: 'LA6106' }, { flight: 'LA7088' }, { flight: 'LA6537' },
+      { flight: 'LA6355' }, { flight: 'LA2695' },
+      { time: '21:20', kind: 'transfer', title: 'Arrive in Lima, meet your driver', text: 'At Jorge Chávez Airport, a SITA representative meets you after customs and drives you to the hotel. The New York flight lands at 10:00 PM.' },
+      { time: null, kind: 'hotel', title: 'Check in at the Pullman', text: 'Miraflores, Lima. You stay here two nights.', hotel: 'pullman' }
+    ],
+    tips: [
+      'Fill out any immigration form on the plane and keep your passport handy for arrival.',
+      'Lima is on the same clock as Boston and New York, and 1 hour ahead of Chicago.',
+      'It is a late arrival. Breakfast is included tomorrow before the 9:00 AM tour.'
+    ],
+    bring: ['Passport', 'Phone charger and power bank', 'A pen for arrival forms']
+  },
+  {
+    n: 2, date: '2026-12-20', title: 'Historic Lima', city: 'lima', hotel: 'pullman',
+    meals: ['B', 'L'], scene: 'coast',
+    summary: 'A private morning tour of old Lima, lunch at the Larco Museum, then a free afternoon by the ocean.',
+    events: [
+      { time: null, kind: 'meal', title: 'Breakfast at the hotel', text: 'Included.' },
+      { time: '09:00', kind: 'tour', title: 'Private tour of historic Lima', text: 'Your guide picks you up at the hotel. You visit Casa Aliaga, a family mansion from 1535 and one of the oldest houses in the Americas, then the Plaza Mayor and Lima Cathedral.' },
+      { time: null, kind: 'tour', title: 'Larco Museum', text: 'An 18th-century mansion in Pueblo Libre holding 5,000 years of Peruvian history, including a famous room of gold and silver. Gardens full of bougainvillea.' },
+      { time: null, kind: 'meal', title: 'Lunch at Café del Museo Larco', text: 'Included. Then you are driven back to the hotel.' },
+      { time: null, kind: 'free', title: 'Free afternoon and evening', text: 'Walk the clifftop Malecón to Parque del Amor for sunset over the Pacific. Dinner is on your own.' }
+    ],
+    tips: [
+      'Lima’s famous ceviche is a lunch dish. Many cevicherías close by late afternoon.',
+      'Use Uber or Cabify, or ask the hotel to call a taxi, instead of hailing one on the street.',
+      'Do not drink the tap water. Bottled water is everywhere.'
+    ],
+    bring: ['Sunscreen and sunglasses', 'Comfortable shoes', 'Some soles for tips and snacks']
+  },
+  {
+    n: 3, date: '2026-12-21', title: 'Fly to the Sacred Valley', city: 'valley', hotel: 'hacienda',
+    meals: ['B', 'L'], scene: 'valley',
+    summary: 'A morning flight to Cusco, alpacas in Yucay, and two nights in the Sacred Valley.',
+    events: [
+      { time: null, kind: 'transfer', title: 'Hotel pickup for the airport', text: 'A SITA driver takes you to Jorge Chávez Airport. Confirm the pickup time at the front desk the night before.' },
+      { flight: 'LA2077' },
+      { time: null, kind: 'transfer', title: 'Drive into the Sacred Valley', text: 'A driver meets you at Cusco airport. The valley sits lower than Cusco, which makes it easier on your body.' },
+      { time: null, kind: 'tour', title: 'Living Museum of Yucay', text: 'See weaving, pottery and silverwork made the Inca way. Alpacas, llamas and sheep live here, and you can feed them.' },
+      { time: null, kind: 'meal', title: 'Lunch on the way', text: 'Included.' },
+      { time: null, kind: 'hotel', title: 'Check in at Inkaterra Hacienda Urubamba', text: 'Two nights in the heart of the Sacred Valley.', hotel: 'hacienda' }
+    ],
+    tips: [
+      'First day at altitude: walk slowly, drink lots of water, and go easy on alcohol tonight.',
+      'Many hotels offer free coca tea (mate de coca), a local remedy for altitude.',
+      'One checked bag each on this flight.'
+    ],
+    bring: ['Passport for the flight', 'A warm layer for the evening', 'Water bottle']
+  },
+  {
+    n: 4, date: '2026-12-22', title: 'Chinchero, Maras and Moray', city: 'valley', hotel: 'hacienda',
+    meals: ['B', 'L'], scene: 'valley',
+    summary: 'A full private day in the Sacred Valley: an Inca town, thousands of salt pools, and giant circular terraces.',
+    events: [
+      { time: null, kind: 'meal', title: 'Breakfast at the hotel', text: 'Included.' },
+      { time: '09:00', kind: 'tour', title: 'Chinchero', text: 'An important Inca town with farming terraces and a 17th-century church built on an Inca palace. You see the church from outside only. Chinchero is the highest point of the whole trip, about 12,300 ft.' },
+      { time: null, kind: 'meal', title: 'Free time for lunch', text: 'Lunch is included today.' },
+      { time: null, kind: 'tour', title: 'Maras salt pans', text: 'Thousands of salt pools on the hillside, fed by a salty spring and worked by local families since before the Incas.' },
+      { time: null, kind: 'tour', title: 'Moray', text: 'Huge circular terraces sunk into the earth. Many think the Incas used them to test crops at different temperatures.' },
+      { time: null, kind: 'hotel', title: 'Back to the hotel', text: 'Evening at the hacienda.', hotel: 'hacienda' }
+    ],
+    tips: [
+      'Tonight, pack a small bag for Machu Picchu. The train allows one bag of 11 lb (5 kg). Your big bags go ahead to Cusco.',
+      'The sun is very strong at this height, even when it is cool. Wear a hat and sunscreen.',
+      'Restrooms on the road often cost S/1 and may not have paper. Carry tissues and coins.'
+    ],
+    bring: ['Hat and sunscreen', 'Rain jacket', 'Small bills in soles', 'Tissues']
+  },
+  {
+    n: 5, date: '2026-12-23', title: 'Train to Machu Picchu', city: 'machu', hotel: 'mapi',
+    meals: ['B', 'D'], scene: 'machu',
+    summary: 'The Vistadome train along the river, then your first guided visit to Machu Picchu.',
+    events: [
+      { time: null, kind: 'note', title: 'Leave big bags at the hotel', text: 'Bring only your small bag (11 lb / 5 kg max). The rest of your luggage is taken to Cusco.' },
+      { time: null, kind: 'transfer', title: 'Pickup to Ollantaytambo station', text: 'A SITA representative drives you to the station and helps you board.' },
+      { time: null, kind: 'train', title: 'Vistadome train to Aguas Calientes', text: 'Glass-roofed cars follow the Urubamba River down into the cloud forest. Sit on the left side going down for the best river views.' },
+      { time: null, kind: 'tour', title: 'Private guided tour of Machu Picchu', text: 'A 25-minute bus ride up the mountain. Your guide walks you through the citadel built for the Inca ruler Pachacútec.' },
+      { time: null, kind: 'meal', title: 'Lunch at Café Inkaterra', text: 'Included. A set menu with views of the Vilcanota River.' },
+      { time: null, kind: 'hotel', title: 'Check in at El MaPi', text: 'Two nights in Aguas Calientes. Dinner tonight is included.', hotel: 'mapi' }
+    ],
+    tips: [
+      'You need your original passport to enter Machu Picchu. A copy is not accepted.',
+      'There are no restrooms inside Machu Picchu. Use the ones at the entrance before you go in.',
+      'Food, large bags, drones and walking sticks without rubber tips are not allowed inside.'
+    ],
+    bring: ['Passport', 'Machu Picchu and train tickets', 'Small backpack', 'Rain jacket', 'Insect repellent', 'Water']
+  },
+  {
+    n: 6, date: '2026-12-24', title: 'Machu Picchu again, Christmas Eve', city: 'machu', hotel: 'mapi',
+    meals: ['B'], scene: 'machu', holiday: 'Christmas Eve',
+    summary: 'A second visit on your own, with a hike up Machu Picchu Mountain for anyone who wants it.',
+    events: [
+      { time: null, kind: 'meal', title: 'Breakfast at the hotel', text: 'Included. Eat well if you are hiking.' },
+      { time: null, kind: 'tour', title: 'Machu Picchu, second visit (no guide)', text: 'Your entry time is set when the tickets are confirmed. Check your ticket for the exact time and circuit.' },
+      { time: null, kind: 'tour', title: 'Machu Picchu Mountain hike', text: 'From your entry time you have 30 minutes to reach the mountain trailhead. The summit is about 10,100 ft. Expect steep stone stairs and 3 to 4 hours round trip.' },
+      { time: null, kind: 'free', title: 'Afternoon in Aguas Calientes', text: 'The hot springs, the artisan market by the station, or the site museum at the bottom of the mountain.' },
+      { time: null, kind: 'meal', title: 'Christmas Eve dinner (on your own)', text: 'Dinner is not included tonight, and restaurants fill up. Reserve a table early in the day. Peruvians celebrate at midnight with fireworks, panetón and hot chocolate.' }
+    ],
+    tips: [
+      'Check with SITA that your Machu Picchu tickets are confirmed and note your entry time.',
+      'Bring water and a snack for the hike, then eat it outside the site (food is not allowed inside).',
+      'Sand flies bite here. Wear repellent and long sleeves in the afternoon.'
+    ],
+    bring: ['Passport', 'Machu Picchu ticket', 'Water and snacks', 'Rain jacket', 'Hiking shoes', 'Swimsuit for the hot springs']
+  },
+  {
+    n: 7, date: '2026-12-25', title: 'Christmas in Cusco', city: 'cusco', hotel: 'aranwa',
+    meals: ['B'], scene: 'cusco', holiday: 'Christmas Day',
+    summary: 'The train back up the valley, then a drive to Cusco, the old Inca capital.',
+    events: [
+      { time: null, kind: 'train', title: 'Vistadome train to Ollantaytambo', text: 'Check your train ticket for the departure time. The station is at the bottom of town.' },
+      { time: null, kind: 'transfer', title: 'Drive to Cusco', text: 'A SITA representative meets you at Ollantaytambo station. The drive takes about 1.5 to 2 hours.' },
+      { time: null, kind: 'hotel', title: 'Check in at Aranwa Cusco', text: 'Your big bags should be waiting for you. Two nights here.', hotel: 'aranwa' },
+      { time: null, kind: 'free', title: 'Christmas evening in the Plaza de Armas', text: 'A 5-minute walk from the hotel. The cathedral and the square are lit up at night.' }
+    ],
+    tips: [
+      'Cusco is the highest place you sleep (about 11,150 ft). Take stairs slowly.',
+      'Many shops are closed on Christmas Day. Restaurants near the Plaza de Armas stay open.',
+      'Nights are cold, around 40°F. Bring a warm jacket to dinner.'
+    ],
+    bring: ['Train ticket', 'Warm jacket', 'Passport']
+  },
+  {
+    n: 8, date: '2026-12-26', title: 'Cusco city tour', city: 'cusco', hotel: 'aranwa',
+    meals: ['B'], scene: 'cusco',
+    summary: 'A private morning tour of Inca Cusco, then a free afternoon to explore.',
+    events: [
+      { time: null, kind: 'meal', title: 'Breakfast at the hotel', text: 'Included.' },
+      { time: '09:00', kind: 'tour', title: 'Qorikancha, Temple of the Sun', text: 'The Incas’ most sacred temple, once covered in sheets of gold. The Spanish built a convent on top of its walls.' },
+      { time: null, kind: 'tour', title: 'Sacsayhuamán', text: 'Giant zigzag walls of stones weighing many tons, fitted together without mortar, above the city.' },
+      { time: null, kind: 'tour', title: 'Cusco Cathedral', text: 'Built from 1560 to 1654 with stones taken from Sacsayhuamán. Look for the Last Supper painting with a guinea pig on the table.' },
+      { time: null, kind: 'free', title: 'Free afternoon', text: 'San Blas for crafts and views, the 12-angled stone on Hatun Rumiyoc street, or San Pedro Market.' }
+    ],
+    tips: [
+      'People in traditional dress with baby alpacas will offer photos for a small tip (a few soles).',
+      'Watch your bag in markets and crowded streets.',
+      'Ask the hotel about a late checkout or luggage storage for tomorrow, since your flight is in the evening.'
+    ],
+    bring: ['Hat and sunscreen', 'Rain jacket', 'Small bills in soles']
+  },
+  {
+    n: 9, date: '2026-12-27', title: 'Fly home tonight', city: 'cusco', hotel: null,
+    meals: ['B'], scene: 'cusco',
+    summary: 'A free morning in Cusco, an evening flight to Lima, then the overnight flight to New York.',
+    events: [
+      { time: null, kind: 'meal', title: 'Breakfast at the hotel', text: 'Included. No hotel tonight.' },
+      { time: null, kind: 'free', title: 'Free morning in Cusco', text: 'Last chance for gifts in San Blas or the Plaza de Armas.' },
+      { time: null, kind: 'transfer', title: 'Pickup to Cusco airport', text: 'A SITA driver takes you to the airport. Confirm the time with the front desk.' },
+      { flight: 'LA2121' },
+      { time: '19:35', kind: 'note', title: 'About 4½ hours at Lima airport', text: 'Your Cusco flight is on a separate booking from your flight home, so plan to collect checked bags in Lima and check them again at international departures. Confirm with SITA.' },
+      { flight: 'LA2468' }
+    ],
+    tips: [
+      'The flight to New York leaves at 12:05 AM. That is tonight, Sunday, just after midnight.',
+      'Pisco makes a good gift, but put it in your checked bag.',
+      'Ancient artifacts cannot be taken out of Peru. Buy copies from shops that give receipts.'
+    ],
+    bring: ['Passport', 'Snacks for the long wait', 'Neck pillow']
+  },
+  {
+    n: 10, date: '2026-12-28', title: 'Home', city: null, hotel: null,
+    meals: [], scene: 'home',
+    summary: 'Land in New York in the morning and connect home.',
+    events: [
+      { time: '08:15', tz: -5, kind: 'transfer', title: 'Land in New York, US customs', text: 'You clear US customs here. The free Mobile Passport Control app from US Customs can make the line faster.' },
+      { flight: 'LA6639' }, { flight: 'LA6549' }
+    ],
+    tips: [
+      'Boston connection: 1 hr 44 min. Chicago connection: 2 hr 35 min.',
+      'Re-check your bags after customs if your airline asks you to.'
+    ],
+    bring: []
+  }
+];
+
+/* Altitude (feet) — sleep elevation and highest point each day */
+const ALTITUDE = [
+  { n: 1, sleep: 500, sleepAt: 'Lima' },
+  { n: 2, sleep: 500, sleepAt: 'Lima' },
+  { n: 3, sleep: 9420, sleepAt: 'Urubamba', peak: 10860, peakAt: 'Cusco airport' },
+  { n: 4, sleep: 9420, sleepAt: 'Urubamba', peak: 12340, peakAt: 'Chinchero' },
+  { n: 5, sleep: 6690, sleepAt: 'Aguas Calientes', peak: 7970, peakAt: 'Machu Picchu' },
+  { n: 6, sleep: 6690, sleepAt: 'Aguas Calientes', peak: 10110, peakAt: 'Machu Picchu Mountain' },
+  { n: 7, sleep: 11150, sleepAt: 'Cusco' },
+  { n: 8, sleep: 11150, sleepAt: 'Cusco', peak: 12140, peakAt: 'Sacsayhuamán' },
+  { n: 9, sleep: 500, sleepAt: 'Lima airport (no hotel)', peak: 11150, peakAt: 'Cusco' }
+];
+
+const PLACES = {
+  lima: {
+    name: 'Lima', days: 'Days 1–2', alt: 'Sea level',
+    intro: 'Peru’s capital sits on cliffs above the Pacific. You stay in Miraflores, a walkable neighborhood with parks, cafés and an ocean-view clifftop path. December is early summer here, with warm afternoons.',
+    see: [
+      { t: 'Malecón and Parque del Amor', d: 'A clifftop path with ocean views. Go at sunset. Paragliders often float past.', on: false },
+      { t: 'Larcomar', d: 'A shopping and dining center built into the cliff, a short walk from the hotel.', on: false },
+      { t: 'Huaca Pucllana', d: 'A 1,500-year-old adobe pyramid right in the middle of Miraflores. The restaurant beside it is lovely at night.', on: false },
+      { t: 'Barranco', d: 'An artsy neighborhood 10 to 15 minutes away, with street murals and the Bridge of Sighs.', on: false },
+      { t: 'Parque Kennedy', d: 'Miraflores’ central park, famous for its many friendly cats.', on: false },
+      { t: 'Casa Aliaga, Cathedral and Larco Museum', d: 'On your Day 2 tour.', on: true }
+    ],
+    eat: [
+      'Ceviche: raw fish cured in lime with chili and onion. Eat it at lunch.',
+      'Lomo saltado: stir-fried beef with onions, tomatoes and fries.',
+      'Chifa: Peruvian-Chinese food, a Lima favorite.',
+      'Picarones: sweet-potato doughnuts with syrup.',
+      'Pisco sour: Peru’s national cocktail.'
+    ],
+    know: [
+      'Use Uber, Cabify or a hotel taxi.',
+      'Don’t drink tap water or have ice at street stalls.',
+      'Restaurants often add tax and service to the bill. Check before tipping.'
+    ]
+  },
+  valley: {
+    name: 'Sacred Valley', days: 'Days 3–4', alt: 'About 9,400 ft',
+    intro: 'A green river valley between Cusco and Machu Picchu, full of Inca terraces and small farming towns. It is lower and warmer than Cusco, which makes it a gentle first stop at altitude.',
+    see: [
+      { t: 'Living Museum of Yucay', d: 'Feed alpacas and watch weavers at work.', on: true },
+      { t: 'Chinchero', d: 'Weaving cooperatives show how wool is dyed with plants and insects.', on: true },
+      { t: 'Maras salt pans', d: 'Thousands of white salt pools stepping down a hill. Buy a bag of pink salt as a gift.', on: true },
+      { t: 'Moray', d: 'Giant circular terraces. The temperature changes from top to bottom.', on: true },
+      { t: 'Ollantaytambo', d: 'A living Inca town. You pass through on Day 5. Look up at the terraces above the station.', on: false }
+    ],
+    eat: [
+      'Trucha: fresh river trout, grilled or fried.',
+      'Choclo con queso: giant-kernel corn with fresh cheese.',
+      'Chicha morada: a sweet drink made from purple corn.',
+      'Andean potatoes: Peru has thousands of kinds.'
+    ],
+    know: [
+      'Day 4 reaches about 12,300 ft in Chinchero. Walk slowly.',
+      'Carry soles in small bills for restrooms, snacks and crafts.',
+      'Weather changes fast. Afternoon rain is common in December.'
+    ]
+  },
+  machu: {
+    name: 'Machu Picchu', days: 'Days 5–6', alt: 'Town 6,700 ft, ruins 8,000 ft',
+    intro: 'Built in the 1400s for the Inca ruler Pachacútec, Machu Picchu sits on a ridge above a deep cloud-forest canyon. You stay below it in Aguas Calientes, a small riverside town you can only reach by train.',
+    see: [
+      { t: 'The classic view', d: 'From the upper terraces near the Guardhouse. Most circuits pass it.', on: true },
+      { t: 'Temple of the Sun', d: 'A curved stone tower built over a rock. Its windows line up with the sun.', on: true },
+      { t: 'Machu Picchu Mountain', d: 'A steep stone-stair climb to about 10,100 ft, with a view down over the ruins.', on: true },
+      { t: 'Hot springs', d: 'Public pools at the top of the main street. Bring a swimsuit and a few soles.', on: false },
+      { t: 'Site museum and garden', d: 'At the bottom of the mountain road, about a 25-minute walk along the river.', on: false },
+      { t: 'Artisan market', d: 'Right by the train station.', on: false }
+    ],
+    eat: [
+      'Café Inkaterra: your Day 5 lunch spot, over the river.',
+      'Wood-fired pizza is everywhere in town.',
+      'Hot chocolate and panetón are the Christmas Eve treat.'
+    ],
+    know: [
+      'Bring your original passport. You can’t get in without it.',
+      'No food, large bags or drones inside. Walking sticks need rubber tips.',
+      'You must follow the circuit printed on your ticket. You can’t go back the way you came.',
+      'Skip unofficial "souvenir" passport stamps. They can cause trouble at border control.',
+      'Sand flies bite in town. Wear repellent.'
+    ]
+  },
+  cusco: {
+    name: 'Cusco', days: 'Days 7–9', alt: 'About 11,150 ft',
+    intro: 'The old capital of the Inca empire, rebuilt by the Spanish on top of Inca stone walls. Your hotel is a 5-minute walk from the Plaza de Armas.',
+    see: [
+      { t: 'Qorikancha, Sacsayhuamán, Cathedral', d: 'On your Day 8 tour.', on: true },
+      { t: 'Plaza de Armas at night', d: 'The main square, lit up for Christmas.', on: false },
+      { t: 'San Blas', d: 'A hillside artists’ quarter with workshops, galleries and views over the rooftops. The streets are steep.', on: false },
+      { t: 'The 12-angled stone', d: 'On Hatun Rumiyoc street. An Inca stone cut to fit its neighbors perfectly on 12 sides.', on: false },
+      { t: 'San Pedro Market', d: 'Fresh juice stands, local food and crafts. Busy, so watch your bag.', on: false },
+      { t: 'Museum of Pre-Columbian Art', d: 'A small, beautiful museum near the cathedral.', on: false },
+      { t: 'Cristo Blanco', d: 'A white statue on the hill with a view over the whole city. Take a taxi up.', on: false }
+    ],
+    eat: [
+      'Alpaca steak: lean and tender.',
+      'Cuy: roast guinea pig, a celebration dish.',
+      'Rocoto relleno: stuffed spicy pepper.',
+      'Quinoa soup: perfect on a cold night.',
+      'Mate de coca: coca-leaf tea, offered in hotel lobbies.'
+    ],
+    know: [
+      'The highest place you sleep. Take stairs slowly and drink water.',
+      'Nights are cold, around 40°F.',
+      'Christmas Day is quiet. Many shops close.',
+      'Buy alpaca from shops with labels. "Baby alpaca" is the softest.'
+    ]
+  }
+};
+
+const PHRASES = [
+  { group: 'Basics', items: [
+    ['Hello', 'Hola', 'OH-lah'],
+    ['Good morning', 'Buenos días', 'BWAY-nos DEE-ahs'],
+    ['Good evening', 'Buenas noches', 'BWAY-nahs NO-chess'],
+    ['Thank you very much', 'Muchas gracias', 'MOO-chahs GRAH-see-ahs'],
+    ['Please', 'Por favor', 'por fah-VOR'],
+    ['Excuse me', 'Disculpe', 'dees-KOOL-peh'],
+    ['Do you speak English?', '¿Habla inglés?', 'AH-blah een-GLESS'],
+    ['I don’t understand', 'No entiendo', 'no en-tee-EN-doh'],
+    ['Merry Christmas!', '¡Feliz Navidad!', 'feh-LEES nah-vee-DAHD']
+  ]},
+  { group: 'Eating out', items: [
+    ['A table for eight, please', 'Una mesa para ocho, por favor', 'OO-nah MEH-sah PAH-rah OH-cho'],
+    ['The check, please', 'La cuenta, por favor', 'lah KWEN-tah por fah-VOR'],
+    ['Still water', 'Agua sin gas', 'AH-gwah seen gahs'],
+    ['No ice, please', 'Sin hielo, por favor', 'seen YEH-loh'],
+    ['Not spicy, please', 'Sin picante, por favor', 'seen pee-KAHN-teh'],
+    ['Delicious!', '¡Muy rico!', 'mwee REE-koh'],
+    ['A pisco sour, please', 'Un pisco sour, por favor', 'oon PEES-koh sour'],
+    ['Cheers!', '¡Salud!', 'sah-LOOD']
+  ]},
+  { group: 'Shopping', items: [
+    ['How much is it?', '¿Cuánto cuesta?', 'KWAN-toh KWES-tah'],
+    ['Can you lower the price?', '¿Me hace un descuento?', 'meh AH-seh oon des-KWEN-toh'],
+    ['Do you take cards?', '¿Aceptan tarjeta?', 'ah-SEP-tahn tar-HEH-tah'],
+    ['Just looking, thank you', 'Solo estoy mirando, gracias', 'SO-loh es-TOY mee-RAHN-doh'],
+    ['Can I take a photo?', '¿Puedo tomar una foto?', 'PWEH-doh toh-MAR OO-nah FOH-toh']
+  ]},
+  { group: 'Getting around', items: [
+    ['Where is the bathroom?', '¿Dónde está el baño?', 'DOHN-deh es-TAH el BAHN-yoh'],
+    ['Please take me to this hotel', 'Por favor, lléveme a este hotel', 'YEH-veh-meh ah ES-teh oh-TEL'],
+    ['How far is it?', '¿Qué tan lejos está?', 'keh tahn LEH-hos es-TAH'],
+    ['Left / right / straight', 'Izquierda / derecha / derecho', 'ees-KYER-dah / deh-REH-chah / deh-REH-cho'],
+    ['Stop here, please', 'Pare aquí, por favor', 'PAH-reh ah-KEE']
+  ]},
+  { group: 'Help', items: [
+    ['Help!', '¡Ayuda!', 'ah-YOO-dah'],
+    ['I need a doctor', 'Necesito un médico', 'neh-seh-SEE-toh oon MEH-dee-koh'],
+    ['I feel sick from the altitude', 'Tengo mal de altura', 'TEN-goh mahl deh ahl-TOO-rah'],
+    ['I’m allergic to…', 'Soy alérgico a… / alérgica a…', 'soy ah-LER-hee-koh ah'],
+    ['Call the police', 'Llame a la policía', 'YAH-meh ah lah poh-lee-SEE-ah']
+  ]},
+  { group: 'Quechua words', note: 'The Inca language, still spoken in the Andes. Locals love hearing it.', items: [
+    ['How are you? (greeting)', 'Allillanchu', 'ah-yee-YAHN-choo', 'qu'],
+    ['Thank you', 'Sulpayki', 'sool-PIE-kee', 'qu'],
+    ['Thanks', 'Añay', 'ahn-YAI', 'qu']
+  ]}
+];
+
+const STAMPS = [
+  { id: 'ceviche', e: '🐟', t: 'Eat ceviche' },
+  { id: 'lomo', e: '🥩', t: 'Lomo saltado' },
+  { id: 'aji', e: '🍛', t: 'Ají de gallina' },
+  { id: 'cuy', e: '🐹', t: 'Try cuy' },
+  { id: 'alpacasteak', e: '🍽️', t: 'Alpaca steak' },
+  { id: 'choclo', e: '🌽', t: 'Choclo con queso' },
+  { id: 'picarones', e: '🍩', t: 'Picarones' },
+  { id: 'lucuma', e: '🍦', t: 'Lúcuma ice cream' },
+  { id: 'chicha', e: '🍇', t: 'Chicha morada' },
+  { id: 'incakola', e: '🥤', t: 'Inca Kola' },
+  { id: 'pisco', e: '🍸', t: 'Pisco sour' },
+  { id: 'coca', e: '🍵', t: 'Coca tea' },
+  { id: 'sunset', e: '🌅', t: 'Pacific sunset' },
+  { id: 'alpaca', e: '🦙', t: 'Feed an alpaca' },
+  { id: 'salt', e: '🧂', t: 'Maras salt' },
+  { id: 'train', e: '🚆', t: 'Ride the Vistadome' },
+  { id: 'mp', e: '⛰️', t: 'See Machu Picchu' },
+  { id: 'summit', e: '🥾', t: 'Climb the mountain' },
+  { id: 'springs', e: '♨️', t: 'Hot springs' },
+  { id: 'cocoa', e: '☕', t: 'Christmas hot chocolate' },
+  { id: 'stone', e: '🧱', t: 'Find the 12-angled stone' },
+  { id: 'plaza', e: '✨', t: 'Plaza at night' },
+  { id: 'quechua', e: '🗣️', t: 'Say thanks in Quechua' },
+  { id: 'wool', e: '🧶', t: 'Buy something alpaca' }
+];
+
+const PACKING = [
+  { group: 'Documents', items: [
+    'Passport (needed at Machu Picchu)',
+    'Photocopy of passport photo page, kept apart from it',
+    'Credit cards (tell your bank you are traveling)',
+    'US cash in small, crisp bills',
+    'Travel insurance card'
+  ]},
+  { group: 'For the train (Days 5–6)', items: [
+    'Small backpack, 11 lb (5 kg) max',
+    'Two days of clothes',
+    'Swimsuit for the hot springs',
+    'Insect repellent'
+  ]},
+  { group: 'Clothes', items: [
+    'Layers: T-shirts plus a fleece or sweater',
+    'Warm jacket for Cusco nights',
+    'Rain jacket or poncho',
+    'Comfortable walking shoes with good grip',
+    'Wide-brim hat',
+    'Something a little nicer for dinners'
+  ]},
+  { group: 'Health and comfort', items: [
+    'Sunscreen (SPF 50)',
+    'Sunglasses',
+    'Personal medications in your carry-on',
+    'Hand sanitizer and tissues',
+    'Refillable water bottle',
+    'Lip balm'
+  ]},
+  { group: 'Tech', items: [
+    'Phone charger and power bank',
+    'Plug adapter if needed (Peru uses US-style and two-round-pin plugs)',
+    'Check chargers say 100–240V. Peru is 220V.',
+    'Download this app to your Home Screen'
+  ]}
+];
+
+const EMERGENCY = [
+  { t: 'Police', n: '105', tel: '105' },
+  { t: 'Ambulance (SAMU)', n: '106', tel: '106' },
+  { t: 'Fire', n: '116', tel: '116' },
+  { t: 'Tourist Police (WhatsApp, English help)', n: '+51 980 122 335', tel: '+51980122335', wa: '51980122335' },
+  { t: 'US Embassy Lima (24 hours)', n: '+51 1 618 2000', tel: '+5116182000' },
+  { t: 'SITA World Travel (your tour company)', n: '+1 818 990 9530', tel: '+18189909530' }
+];
+
+const TIPPING = [
+  ['Restaurants', '10% if no service charge is already on the bill'],
+  ['Private guide', 'About S/30–35 per person for a half day, S/50–60 for a full day'],
+  ['Driver', 'About S/10 per person per day'],
+  ['Hotel housekeeping', 'S/5–10 per room per day'],
+  ['Porters', 'S/3–5 per bag'],
+  ['Taxis', 'No tip. Agree on the price before you get in.']
+];
+
+</script>
+<script>
+/* ===== Pocket Peru — app ===== */
+(function () {
+'use strict';
+
+/* ---------- Icons ---------- */
+const P = {
+  today: '<circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/>',
+  schedule: '<rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/>',
+  flight: '<path d="M17.8 19.2 16 11l3.5-3.5C21 6 21.5 4 21 3c-1-.5-3 0-4.5 1.5L13 8 4.8 6.2c-.5-.1-.9.1-1.1.5l-.3.5c-.2.5-.1 1 .3 1.3L9 12l-2 3H4l-1 1 3 2 2 3 1-1v-3l3-2 3.5 5.3c.3.4.8.5 1.3.3l.5-.2c.4-.3.6-.7.5-1.2z"/>',
+  explore: '<circle cx="12" cy="12" r="10"/><path d="m16.24 7.76-2.12 6.36-6.36 2.12 2.12-6.36z"/>',
+  tools: '<rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/>',
+  bed: '<path d="M2 4v16M2 8h18a2 2 0 0 1 2 2v10M2 17h20M6 8v9"/>',
+  meal: '<path d="M3 2v7c0 1.1.9 2 2 2h4a2 2 0 0 0 2-2V2M7 2v20M21 15V2a5 5 0 0 0-5 5v6c0 1.1.9 2 2 2h3Zm0 0v7"/>',
+  phone: '<path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/>',
+  nav: '<path d="M3 11l19-9-9 19-2-8-8-2z"/>',
+  car: '<path d="M19 17h2c.6 0 1-.4 1-1v-3c0-.9-.7-1.7-1.5-1.9C18.7 10.6 16 10 16 10s-1.3-1.4-2.2-2.3c-.5-.4-1.1-.7-1.8-.7H5c-.6 0-1.1.4-1.4.9l-1.4 2.9A3.7 3.7 0 0 0 2 12v4c0 .6.4 1 1 1h2"/><circle cx="7" cy="17" r="2"/><path d="M9 17h6"/><circle cx="17" cy="17" r="2"/>',
+  train: '<rect x="4" y="3" width="16" height="16" rx="3"/><path d="M4 11h16M12 3v8M8 19l-2 3M16 19l2 3M8 15h.01M16 15h.01"/>',
+  tour: '<path d="M4 15s1-1 4-1 5 2 8 2 4-1 4-1V3s-1 1-4 1-5-2-8-2-4 1-4 1zM4 22v-7"/>',
+  free: '<path d="M12 3l1.9 5.8L20 10l-6.1 1.2L12 17l-1.9-5.8L4 10l6.1-1.2z"/>',
+  note: '<circle cx="12" cy="12" r="10"/><path d="M12 16v-4M12 8h.01"/>',
+  hotel: '<path d="M2 4v16M2 8h18a2 2 0 0 1 2 2v10M2 17h20M6 8v9"/>',
+  transfer: '<path d="M19 17h2c.6 0 1-.4 1-1v-3c0-.9-.7-1.7-1.5-1.9C18.7 10.6 16 10 16 10s-1.3-1.4-2.2-2.3c-.5-.4-1.1-.7-1.8-.7H5c-.6 0-1.1.4-1.4.9l-1.4 2.9A3.7 3.7 0 0 0 2 12v4c0 .6.4 1 1 1h2"/><circle cx="7" cy="17" r="2"/><path d="M9 17h6"/><circle cx="17" cy="17" r="2"/>',
+  mountain: '<path d="m8 3 4 8 5-5 5 15H2L8 3z"/>',
+  money: '<rect x="2" y="6" width="20" height="12" rx="2"/><circle cx="12" cy="12" r="2.5"/><path d="M6 12h.01M18 12h.01"/>',
+  chat: '<path d="m5 8 6 6M4 14l6-6 2-3M2 5h12M7 2h1M22 22l-5-10-5 10M14 18h6"/>',
+  pack: '<path d="M4 10a4 4 0 0 1 4-4h8a4 4 0 0 1 4 4v10a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2ZM8 10h8M8 18h8M8 22v-6a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v6M9 6V4a2 2 0 0 1 2-2h2a2 2 0 0 1 2 2v2"/>',
+  sos: '<path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="M12 8v4M12 16h.01"/>',
+  gear: '<circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 1 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06A1.65 1.65 0 0 0 4.68 15a1.65 1.65 0 0 0-1.51-1H3a2 2 0 1 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06A1.65 1.65 0 0 0 9 4.68a1.65 1.65 0 0 0 1-1.51V3a2 2 0 1 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06A1.65 1.65 0 0 0 19.4 9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 1 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/>',
+  back: '<path d="m15 18-6-6 6-6"/>',
+  chev: '<path d="m9 18 6-6-6-6"/>',
+  check: '<path d="M20 6 9 17l-5-5"/>',
+  speak: '<path d="M11 5 6 9H2v6h4l5 4V5z"/><path d="M15.54 8.46a5 5 0 0 1 0 7.07M19.07 4.93a10 10 0 0 1 0 14.14"/>',
+  stamp: '<path d="M5 22h14M19.27 13.73A2.5 2.5 0 0 0 17.5 13h-11A2.5 2.5 0 0 0 4 15.5V17a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-1.5c0-.66-.26-1.3-.73-1.77ZM14 13V8.5C14 7 15 7 15 5a3 3 0 0 0-3-3c-1.66 0-3 1-3 3s1 2 1 3.5V13"/>',
+  clock: '<circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/>',
+  cloud: '<path d="M17.5 19H9a7 7 0 1 1 6.71-9h1.79a4.5 4.5 0 1 1 0 9Z"/>',
+  x: '<path d="M18 6 6 18M6 6l12 12"/>',
+  swap: '<path d="m16 3 4 4-4 4M20 7H4M8 21l-4-4 4-4M4 17h16"/>',
+  id: '<rect x="3" y="4" width="18" height="16" rx="2"/><circle cx="9" cy="10" r="2"/><path d="M15 8h2M15 12h2M7 16h10"/>',
+  wa: '<path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/>',
+  share: '<path d="M4 12v8a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-8M16 6l-4-4-4 4M12 2v13"/>'
+};
+const icon = (n, cls) => `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"${cls ? ` class="${cls}"` : ''}>${P[n] || P.note}</svg>`;
+
+/* Weather icons */
+const WX = {
+  sun: '<circle cx="12" cy="12" r="4" fill="currentColor" stroke="none"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/>',
+  part: '<path d="M8 2v1.5M3.2 4.2l1 1M2 9h1.5M12.8 4.2l-1 1"/><path d="M5.5 11.5A3.5 3.5 0 0 1 11.6 8"/><path d="M17.5 21H9a5 5 0 1 1 4.8-6.4h1.2a3.2 3.2 0 1 1 2.5 6.4Z"/>',
+  cloud: '<path d="M17.5 19H9a7 7 0 1 1 6.71-9h1.79a4.5 4.5 0 1 1 0 9Z"/>',
+  fog: '<path d="M4 14h16M4 18h12M6 10h14"/>',
+  rain: '<path d="M16 13.5h1.5a4 4 0 1 0-1.2-7.8A6 6 0 1 0 6 13"/><path d="M8 16v3M12 15v5M16 16v3"/>',
+  storm: '<path d="M16 13.5h1.5a4 4 0 1 0-1.2-7.8A6 6 0 1 0 6 13"/><path d="m13 12-3 5h4l-3 5"/>',
+  snow: '<path d="M16 13.5h1.5a4 4 0 1 0-1.2-7.8A6 6 0 1 0 6 13"/><path d="M8 17h.01M12 19h.01M16 17h.01M10 21h.01M14 21h.01"/>'
+};
+function wxKind(code) {
+  if (code === 0 || code === 1) return 'sun';
+  if (code === 2) return 'part';
+  if (code === 3) return 'cloud';
+  if (code === 45 || code === 48) return 'fog';
+  if (code >= 95) return 'storm';
+  if ((code >= 71 && code <= 77) || code === 85 || code === 86) return 'snow';
+  return 'rain';
+}
+const WXLABEL = { sun: 'Sunny', part: 'Partly cloudy', cloud: 'Cloudy', fog: 'Foggy', rain: 'Rain', storm: 'Thunderstorms', snow: 'Snow' };
+const wxIcon = (code) => { const k = wxKind(code); const c = k === 'sun' ? 'wx-sun' : (k === 'rain' || k === 'storm') ? 'wx-rain' : 'wx-cloud';
+  return `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="${c}" role="img" aria-label="${WXLABEL[k]}">${WX[k]}</svg>`; };
+
+/* ---------- Storage ---------- */
+const store = {
+  get(k, d) { try { const v = localStorage.getItem('pp_' + k); return v === null ? d : JSON.parse(v); } catch (e) { return d; } },
+  set(k, v) { try { localStorage.setItem('pp_' + k, JSON.stringify(v)); } catch (e) {} }
+};
+const S = {
+  group: store.get('group', null),
+  size: store.get('size', '1'),
+  theme: store.get('theme', 'auto'),
+  stamps: new Set(store.get('stamps', [])),
+  packed: new Set(store.get('packed', [])),
+  hideInstall: store.get('hideInstall', false),
+  usd: store.get('usd', true)
+};
+const darkMQ = window.matchMedia ? matchMedia('(prefers-color-scheme: dark)') : null;
+function applyPrefs() {
+  const h = document.documentElement;
+  h.dataset.size = S.size;
+  const dark = S.theme === 'dark' || (S.theme === 'auto' && darkMQ && darkMQ.matches);
+  h.dataset.mode = dark ? 'dark' : 'light';
+  const m = document.querySelector('meta[name="theme-color"]'); if (m) m.setAttribute('content', dark ? '#1D1713' : '#5B2A6E');
+}
+applyPrefs();
+if (darkMQ && darkMQ.addEventListener) darkMQ.addEventListener('change', applyPrefs);
+
+/* ---------- Time ---------- */
+// ?now=2026-12-23T10:00 previews the app at that Peru time.
+let SHIFT = 0;
+(function () {
+  const m = location.search.match(/[?&]now=([^&]+)/);
+  if (m) {
+    const [d, t] = decodeURIComponent(m[1]).split('T');
+    const target = ts(d, (t || '12:00').slice(0, 5), -5);
+    if (!isNaN(target)) SHIFT = target - Date.now();
+  }
+})();
+const now = () => Date.now() + SHIFT;
+function ts(date, hhmm, tz) {
+  const [y, mo, d] = date.split('-').map(Number);
+  const [h, mi] = hhmm.split(':').map(Number);
+  return Date.UTC(y, mo - 1, d, h - tz, mi);
+}
+function peru(t) { // Peru wall-clock parts
+  const d = new Date(t - 5 * 3600e3);
+  const pad = (n) => String(n).padStart(2, '0');
+  return { date: `${d.getUTCFullYear()}-${pad(d.getUTCMonth() + 1)}-${pad(d.getUTCDate())}`, h: d.getUTCHours(), m: d.getUTCMinutes() };
+}
+const MONTHS = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'];
+const WDAYS = ['Sunday', 'Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday'];
+function dateObj(s) { const [y, m, d] = s.split('-').map(Number); return new Date(Date.UTC(y, m - 1, d)); }
+function fmtDate(s, long) {
+  const d = dateObj(s);
+  return long ? `${WDAYS[d.getUTCDay()]}, ${MONTHS[d.getUTCMonth()]} ${d.getUTCDate()}`
+    : `${WDAYS[d.getUTCDay()].slice(0, 3)}, ${MONTHS[d.getUTCMonth()].slice(0, 3)} ${d.getUTCDate()}`;
+}
+function fmtTime(hhmm) {
+  let [h, m] = hhmm.split(':').map(Number);
+  const ap = h >= 12 ? 'PM' : 'AM'; h = h % 12 || 12;
+  return `${h}:${String(m).padStart(2, '0')} ${ap}`;
+}
+function fmtDur(ms) {
+  const mins = Math.max(0, Math.round(ms / 60000));
+  const d = Math.floor(mins / 1440), h = Math.floor((mins % 1440) / 60), m = mins % 60;
+  if (d >= 1) return `${d} day${d > 1 ? 's' : ''}${h ? ` ${h} hr` : ''}`;
+  if (h >= 1) return `${h} hr${m ? ` ${m} min` : ''}`;
+  return `${m} min`;
+}
+function peruClock() {
+  const p = peru(now());
+  return fmtTime(`${p.h}:${p.m}`);
+}
+
+/* ---------- Trip helpers ---------- */
+const esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+const groupFlights = (g) => Object.keys(FLIGHTS).filter((k) => !g || FLIGHTS[k].groups.includes(g)).map((k) => Object.assign({ id: k }, FLIGHTS[k]));
+const depTs = (f) => ts(f.date, f.dep, f.depTz);
+const arrTs = (f) => ts(f.date, f.arr, f.arrTz);
+function tripStart() { const fl = groupFlights(S.group).filter((f) => f.date === TRIP.start); return Math.min(...fl.map(depTs)); }
+function tripEnd() { const fl = groupFlights(S.group).filter((f) => f.date === TRIP.end); return Math.max(...fl.map(arrTs)); }
+
+function expandEvents(day) {
+  const out = [];
+  day.events.forEach((e) => {
+    if (e.flight) {
+      const f = FLIGHTS[e.flight];
+      if (S.group && !f.groups.includes(S.group)) return;
+      const tags = S.group ? [] : (f.groups.length === 3 ? [] : f.groups.map((g) => `From ${TRIP.groups[g].name}`));
+      const tzNote = f.depTz === -6 ? 'Chicago time' : (f.fc === 'LIM' || f.fc === 'CUZ' ? '' : '');
+      out.push({ kind: 'flight', time: f.dep, at: depTs(f), title: `${f.no}: ${f.from} to ${f.to}`,
+        text: `Departs ${fmtTime(f.dep)}${f.depTz === -6 ? ' Chicago time' : ''}, lands ${fmtTime(f.arr)}${f.arrTz === -6 ? ' Chicago time' : ''}.`,
+        tags, note: f.note, tzNote });
+    } else {
+      out.push(Object.assign({}, e, { at: e.time ? ts(day.date, e.time, e.tz ?? -5) : null }));
+    }
+  });
+  return out;
+}
+function currentDayIndex(t) {
+  const p = peru(t);
+  if (p.date === '2026-12-28' && p.h < 1) return 8; // the 12:05 AM flight belongs to Day 9
+  return DAYS.findIndex((d) => d.date === p.date);
+}
+function phase(t) {
+  if (t < tripStart()) return 'before';
+  if (t > tripEnd() + 6 * 3600e3) return 'after';
+  return 'during';
+}
+function sceneFor(t) {
+  const h = peru(t).h;
+  if (h >= 5 && h < 7) return 'dawn';
+  if (h >= 7 && h < 17) return 'day';
+  if (h >= 17 && h < 19) return 'dusk';
+  return 'night';
+}
+
+/* ---------- Embroidered city scenes ---------- */
+const DIAMOND = '<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 0l3 3v2h2l3 3-3 3h-2v2l-3 3-3-3v-2H3L0 8l3-3h2V3z" fill="#F2B705"/><rect x="6" y="6" width="4" height="4" fill="#C2185B"/></svg>';
+function scene(city, night) {
+  const sky = night
+    ? `<circle cx="318" cy="30" r="15" fill="#F6EBDD"/><circle cx="325" cy="25" r="13" fill="var(--wool)"/>` + [[40,20],[90,34],[150,14],[200,30],[250,12],[370,40],[120,50]].map(([x, y]) => `<path d="M${x - 3} ${y}h6M${x} ${y - 3}v6" stroke="#F2B705" stroke-width="1.6"/>`).join('')
+    : `<circle cx="318" cy="32" r="18" fill="#F2B705"/><circle cx="318" cy="32" r="25" fill="none" stroke="#E8711A" stroke-width="2" stroke-dasharray="4 4"/>`;
+  const far = `<path class="sc-far" d="M0 92 L58 40 L102 68 L156 26 L218 74 L268 44 L330 80 L390 52 V120 H0z"/><path d="M0 92 L58 40 L102 68 L156 26 L218 74 L268 44 L330 80 L390 52" fill="none" stroke="#E9B6CF" stroke-width="2" stroke-dasharray="5 4"/>`;
+  const S = {
+    machu: `${far}
+      <path d="M196 120 L214 70 C222 40 236 18 256 14 C270 12 280 28 288 52 C298 82 310 102 330 120Z" fill="#2E7D4F"/>
+      <path d="M214 70 C222 40 236 18 256 14 C270 12 280 28 288 52 C298 82 310 102 330 120" fill="none" stroke="#F2B705" stroke-width="2" stroke-dasharray="5 4"/>
+      <path d="M40 120 L60 92 C100 82 160 80 204 88 L222 120Z" fill="#3E9A62"/>
+      <g fill="#FFF4E2" stroke="#3B1F3F" stroke-width="1.2"><rect x="96" y="80" width="12" height="8"/><rect x="112" y="77" width="16" height="11"/><rect x="132" y="79" width="11" height="9"/><rect x="147" y="76" width="15" height="12"/><rect x="166" y="80" width="11" height="8"/></g>
+      <path d="M62 98h130M58 105h138M54 112h146" stroke="#F2B705" stroke-width="2" stroke-dasharray="6 5"/>
+      <path d="M0 120 V100 C16 102 30 110 40 120Z" fill="#2E7D4F"/>`,
+    valley: `${far}
+      <path d="M0 120 V88 C70 76 140 80 210 92 C270 102 330 92 390 84 V120z" fill="#2E7D4F"/>
+      <path d="M10 98H200M20 105H220M30 112H240" stroke="#F2B705" stroke-width="2" stroke-dasharray="6 5"/>
+      <path d="M300 114 v-14 c0-6 4-9 10-9 h10 c2-8 2-16 6-18 c4 0 5 3 4 6 l-2 14 c4 2 4 6 4 10 v11 h-4 v-9 h-14 v9 h-4 v-9 c-3 0-5 0-6 0 v9z" fill="#FFF4E2" stroke="#3B1F3F" stroke-width="1.5"/>
+      <circle cx="328" cy="78" r="1.4" fill="#3B1F3F"/>`,
+    lima: `<path d="M0 84 H390 V120 H0z" fill="#5B2A6E"/>
+      <path d="M150 94h160M180 104h110M210 113h60" stroke="#FFF4E2" stroke-width="2" stroke-dasharray="7 5" stroke-linecap="round"/>
+      <path d="M0 50 L44 44 L70 58 L96 54 L120 120 H0z" fill="#E8711A"/>
+      <path d="M0 50 L44 44 L70 58 L96 54 L120 120" fill="none" stroke="#3B1F3F" stroke-width="2" stroke-dasharray="5 4"/>
+      <g fill="#FFF4E2" stroke="#3B1F3F" stroke-width="1.2"><rect x="14" y="30" width="10" height="16"/><rect x="28" y="22" width="9" height="24"/><rect x="41" y="32" width="12" height="13"/></g>
+      <path d="M196 34 c12-10 30-10 42 0" fill="none" stroke="#C2185B" stroke-width="5" stroke-linecap="round"/>
+      <path d="M201 34 L215 54 M233 34 L219 54" stroke="#3B1F3F" stroke-width="1.4"/><circle cx="217" cy="57" r="3.5" fill="#3B1F3F"/>`,
+    cusco: `${far}
+      <path d="M0 120 V96 H390 V120z" fill="#3E9A62"/>
+      <g stroke="#3B1F3F" stroke-width="1.2">
+        <path d="M30 120 V92 L50 80 L70 92 V120z" fill="#E8711A"/><path d="M80 120 V96 L96 86 L112 96 V120z" fill="#C2185B"/>
+        <path d="M250 120 V94 L268 82 L286 94 V120z" fill="#E8711A"/><path d="M296 120 V98 L312 88 L328 98 V120z" fill="#C2185B"/><path d="M336 120 V94 L354 84 L372 94 V120z" fill="#E8711A"/>
+        <rect x="140" y="74" width="80" height="46" fill="#FFF4E2"/><rect x="132" y="56" width="18" height="64" fill="#FFF4E2"/><rect x="210" y="56" width="18" height="64" fill="#FFF4E2"/>
+        <path d="M132 56 L141 44 L150 56z M210 56 L219 44 L228 56z" fill="#F2B705"/><path d="M172 120 V98 a8 8 0 0 1 16 0 V120z" fill="#5B2A6E"/>
+      </g>
+      <path d="M0 110 H30 M112 110 H132 M228 110 H250" stroke="#F2B705" stroke-width="2" stroke-dasharray="5 4"/>`
+  };
+  return `<svg class="scene" viewBox="0 0 390 120" role="img" aria-label="Embroidered-style picture of ${({ machu: 'Machu Picchu', valley: 'the Sacred Valley with an alpaca', lima: 'the Lima cliffs above the Pacific', cusco: 'Cusco rooftops and the cathedral' })[city] || 'the Andes'}">${sky}${S[city] || S.machu}</svg>`;
+}
+function isNight(t) { const h = peru(t).h; return h >= 19 || h < 6; }
+function patch(n, color, big) {
+  return `<div class="patch${big ? ' big' : ''}" aria-hidden="true"><svg viewBox="0 0 58 58"><path d="M29 1 L41 13 L45 13 L45 17 L57 29 L45 41 L45 45 L41 45 L29 57 L17 45 L13 45 L13 41 L1 29 L13 17 L13 13 L17 13 Z" fill="${color}" stroke="#F2B705" stroke-width="2" stroke-dasharray="4 3"/></svg><b>${n}</b></div>`;
+}
+const PATCH_COLORS = ['#5B2A6E', '#2E7D4F', '#E8711A', '#2E7D4F'];
+const TOP = '<div class="stripes" aria-hidden="true"></div><div class="band" aria-hidden="true"></div>';
+
+/* Small place thumbnails for Explore */
+function thumb(key) {
+  const T = {
+    lima: `<rect width="64" height="64" fill="#F2B705"/><circle cx="44" cy="22" r="8" fill="#FFF4E2"/><rect y="38" width="64" height="26" fill="#5B2A6E"/><path d="M26 46h28M34 54h20" stroke="#FFF4E2" stroke-width="2" stroke-dasharray="5 3"/><path d="M0 64V28l14 4 6 32z" fill="#E8711A" stroke="#3B1F3F" stroke-dasharray="3 2"/>`,
+    valley: `<rect width="64" height="64" fill="#FCE6D3"/><path d="M0 40 18 18l14 14 12-16 20 24v24H0z" fill="#5B2A6E"/><path d="M0 48c20-6 40-6 64 0v16H0z" fill="#2E7D4F"/><path d="M4 54h40M8 60h44" stroke="#F2B705" stroke-width="2" stroke-dasharray="5 3"/>`,
+    machu: `<rect width="64" height="64" fill="#FBE3EC"/><circle cx="16" cy="14" r="6" fill="#F2B705"/><path d="M26 64 32 30c2-10 6-16 10-16 4 0 6 6 8 14l8 36z" fill="#2E7D4F" stroke="#F2B705" stroke-dasharray="3 2"/><path d="M4 64l6-14c10-4 22-4 30 0l4 14z" fill="#3E9A62"/><path d="M14 47h4M20 46h5M27 47h4" stroke="#FFF4E2" stroke-width="3"/>`,
+    cusco: `<rect width="64" height="64" fill="#EDE0EF"/><path d="M0 40 16 26l14 10 14-14 20 16v26H0z" fill="#5B2A6E"/><path d="M6 64V46l8-6 8 6v18z" fill="#E8711A"/><rect x="26" y="42" width="14" height="22" fill="#FFF4E2"/><path d="M26 42l7-8 7 8" fill="#F2B705"/><path d="M44 64V48l7-5 7 5v16z" fill="#C2185B"/>`
+  };
+  return `<svg viewBox="0 0 64 64" aria-hidden="true">${T[key]}</svg>`;
+}
+
+/* ---------- Network data (cached for offline) ---------- */
+const NET = { wx: store.get('wx', null), fx: store.get('fx', null) };
+async function loadWeather(force) {
+  if (!force && NET.wx && Date.now() - NET.wx.at < 3600e3) return NET.wx;
+  const keys = Object.keys(CITIES);
+  const url = 'https://api.open-meteo.com/v1/forecast?latitude=' + keys.map((k) => CITIES[k].lat).join(',') +
+    '&longitude=' + keys.map((k) => CITIES[k].lon).join(',') +
+    '&current=temperature_2m,weather_code&daily=weather_code,temperature_2m_max,temperature_2m_min,precipitation_probability_max' +
+    '&temperature_unit=fahrenheit&timezone=America%2FLima&forecast_days=16';
+  try {
+    const r = await fetch(url); if (!r.ok) throw 0;
+    const j = await r.json(); const arr = Array.isArray(j) ? j : [j];
+    const data = {}; keys.forEach((k, i) => { data[k] = arr[i]; });
+    NET.wx = { at: Date.now(), data }; store.set('wx', NET.wx);
+  } catch (e) {}
+  return NET.wx;
+}
+async function loadRate() {
+  if (NET.fx && Date.now() - NET.fx.at < 6 * 3600e3) return NET.fx;
+  try {
+    const r = await fetch('https://open.er-api.com/v6/latest/USD'); if (!r.ok) throw 0;
+    const j = await r.json(); if (!j.rates || !j.rates.PEN) throw 0;
+    NET.fx = { at: Date.now(), rate: j.rates.PEN }; store.set('fx', NET.fx);
+  } catch (e) {}
+  return NET.fx;
+}
+const RATE_FALLBACK = 3.48; // BCRP interbank, Dec 10 2026
+const rate = () => (NET.fx && NET.fx.rate) || RATE_FALLBACK;
+
+/* ---------- Shared pieces ---------- */
+const mapsUrl = (q) => (/iPhone|iPad|Macintosh/.test(navigator.userAgent) ? 'https://maps.apple.com/?q=' : 'https://www.google.com/maps/search/?api=1&query=') + encodeURIComponent(q);
+function hotelCard(key, label) {
+  const h = HOTELS[key];
+  return `<div class="card hotel"><div class="rib" aria-hidden="true"></div><div class="in">
+    <div class="where">${label || 'Tonight'}</div>
+    <h3>${esc(h.name)}</h3>
+    <p class="addr">${esc(h.address)}</p>
+    <div class="actions">
+      <a class="btn" href="tel:${h.phone}">${icon('phone')}Call</a>
+      <a class="btn" href="${mapsUrl(h.maps)}" target="_blank" rel="noopener">${icon('nav')}Directions</a>
+      <a class="btn" href="#/driver/${key}">${icon('car')}Show driver</a>
+    </div>
+  </div></div>`;
+}
+function pageHead(back, backLabel, title, meta) {
+  return `${TOP}<header class="pagehead"><div class="wrap">
+    <a class="back" href="#/${back}">${icon('back')}${esc(backLabel)}</a>
+    <h1>${esc(title)}</h1>${meta ? `<p class="meta">${meta}</p>` : ''}
+  </div></header>`;
+}
+function groupPicker(compact) {
+  return `<div class="seg" role="group" aria-label="Which city are you flying from?">
+    ${Object.keys(TRIP.groups).map((g) => `<button type="button" data-group="${g}" aria-pressed="${S.group === g}">${TRIP.groups[g].name}</button>`).join('')}
+  </div>`;
+}
+function timelineHTML(day, live) {
+  const evs = expandEvents(day);
+  const t = now();
+  let lastPast = -1;
+  if (live) evs.forEach((e, i) => { if (e.at && e.at <= t) lastPast = i; });
+  const untimed = evs.some((e) => !e.time);
+  const anyTime = evs.some((e) => e.time);
+  return `${untimed ? `<p class="tl-note">${anyTime ? 'Steps without a time' : 'Exact times'} are set by your guide or driver.</p>` : ''}<ol class="timeline${anyTime ? '' : ' notimes'}">${evs.map((e, i) => {
+    const cls = ['k-' + e.kind]; if (live && i < lastPast) cls.push('past'); if (live && i === lastPast + 1) cls.push('current');
+    const time = e.time ? fmtTime(e.time).replace(' ', '&nbsp;') : '';
+    return `<li class="${cls.join(' ')}">
+      <div class="t">${time}</div>
+      <div class="dot">${icon(e.kind)}</div>
+      <div class="body"><h3>${esc(e.title)}</h3>${e.text ? `<p>${esc(e.text)}</p>` : ''}
+        ${(e.tags || []).map((g) => `<span class="tag">${esc(g)}</span>`).join('')}
+        ${e.note ? `<span class="flag">${esc(e.note)}</span>` : ''}
+        ${e.hotel ? `<p><a href="#/driver/${e.hotel}" class="small" style="font-weight:700;color:var(--crimson)">Show the address to a driver</a></p>` : ''}
+      </div></li>`;
+  }).join('')}</ol>`;
+}
+function isIOS() { return /iPhone|iPad|iPod/.test(navigator.userAgent); }
+function standalone() { return window.navigator.standalone === true || matchMedia('(display-mode: standalone)').matches; }
+function installCard() {
+  if (S.hideInstall || standalone() || !isIOS()) return '';
+  return `<div class="notice" id="install">
+    <button class="x" data-act="hide-install" aria-label="Dismiss">${icon('x')}</button>
+    <h3>Put Pocket Peru on your Home Screen</h3>
+    <p>Tap the Share button ${icon('share').replace('<svg', '<svg style="display:inline;width:18px;height:18px;vertical-align:-3px"')} at the bottom of Safari, then choose <b>Add to Home Screen</b>. It works offline after that.</p>
+  </div>`;
+}
+function groupPrompt() {
+  if (S.group) return '';
+  return `<div class="notice"><h3>Which city are you flying from?</h3>
+    <p>This shows you only your own flights. You can change it later in Settings.</p>${groupPicker()}</div>`;
+}
+
+/* ---------- Views ---------- */
+function viewToday() {
+  const t = now(); const ph = phase(t); const night = isNight(t);
+  const home = S.group ? TRIP.groups[S.group].name : null;
+  const clock = `<div class="clock">Peru <b>${peruClock()}</b>${home === 'Chicago' ? '<br>1 hr ahead of Chicago' : ''}</div>`;
+  const hero = (chip, inner, city) => `<section class="hero">${TOP}<div class="hero-text"><div class="toprow"><span class="chip-day">${DIAMOND}${chip}</span>${clock}</div>${inner}</div>${scene(city, night)}<div class="ground"></div></section>`;
+
+  if (ph === 'before') {
+    const ms = tripStart() - t;
+    const days = Math.ceil((dateObj(TRIP.start) - dateObj(peru(t).date)) / 864e5);
+    const big = days > 1 ? `${days} days` : days === 1 ? 'Tomorrow' : fmtDur(ms);
+    const first = groupFlights(S.group).filter((f) => f.date === TRIP.start)[0];
+    return `${hero('Pocket Peru', `<div class="count-big">${big}</div>
+        <p class="sub">${days >= 1 ? 'until Peru' : 'until your first flight'}. ${fmtDate(TRIP.start, true)}.</p>`, 'machu')}
+      <div class="wrap">
+        <div class="section stack">${installCard()}${groupPrompt()}</div>
+        ${S.group && first ? `<div class="section"><h2>Your first flight</h2>${passHTML(first)}</div>` : ''}
+        <div class="section"><h2>Before you go</h2><div class="card"><ul class="list">
+          <li>Pack a small bag for the Machu Picchu train: <b>11 lb (5 kg) max</b>. Big bags go ahead to Cusco.</li>
+          <li>Bring your <b>original passport</b>. You need it at Machu Picchu.</li>
+          <li>Tell your bank and card companies you’ll be in Peru.</li>
+          <li>Bring US cash in small, crisp bills. Torn notes are refused.</li>
+          <li>Reserve Christmas Eve dinner in Aguas Calientes. It isn’t included.</li>
+        </ul><a class="btn wide" style="margin-top:16px" href="#/tool/packing">${icon('pack')}Open the packing list</a></div></div>
+        <div class="section"><h2>The trip at a glance</h2>${glance()}</div>
+        <p class="foot">Peru is 1 hour ahead of Chicago and on the same time as Boston and New York.</p>
+      </div>`;
+  }
+
+  if (ph === 'after') {
+    return `${hero('Pocket Peru', `<h1>Welcome home</h1>
+      <p class="sub">You collected ${S.stamps.size} of ${STAMPS.length} Peru Passport stamps.</p>`, 'machu')}
+      <div class="wrap"><div class="section"><a class="passport-cover" href="#/passport"><div><h3>Peru Passport</h3><p>See every stamp you collected.</p></div><div class="count">${S.stamps.size}<small>of ${STAMPS.length}</small></div></a></div>
+      <div class="section"><a class="btn wide" href="#/schedule">${icon('schedule')}Look back at the schedule</a></div></div>`;
+  }
+
+  // During the trip
+  let di = currentDayIndex(t); if (di < 0) di = 0;
+  const day = DAYS[di];
+  const evs = expandEvents(day);
+  let lastPast = -1; evs.forEach((e, i) => { if (e.at && e.at <= t) lastPast = i; });
+  let next = evs.find((e) => e.at && e.at > t); let nextDay = day; let label = 'Up next';
+  const tom = DAYS[di + 1];
+  if (!next && tom && peru(t).h >= 19) {
+    nextDay = tom; label = `Tomorrow, Day ${tom.n}`;
+    next = expandEvents(tom).find((e) => e.time) || { kind: 'free', title: tom.title, text: tom.summary };
+  } else if (!next) { label = 'Today'; next = { kind: 'free', title: day.title, text: day.summary }; }
+  const city = day.city || 'lima';
+  const wx = NET.wx && NET.wx.data && NET.wx.data[city];
+  const alt = ALTITUDE.find((a) => a.n === day.n);
+
+  let nextCard = '';
+  if (next) {
+    const [tm, ap] = next.time ? fmtTime(next.time).split(' ') : [icon(next.kind), label === 'Today' ? 'See the plan below' : 'Time set by your guide'];
+    const cd = next.at && next.at > t ? `<span class="countdown">${icon('clock')}In ${fmtDur(next.at - t)}</span>` : '';
+    nextCard = `<a class="next" href="#/day/${nextDay.n}">
+      <div class="when"><b>${tm}</b><span>${ap}</span></div>
+      <div class="what"><div class="label">${label}</div><h3>${esc(next.title)}</h3>${next.text ? `<p>${esc(next.text)}</p>` : ''}${cd}</div></a>`;
+  } else {
+    nextCard = `<div class="card"><h3>That’s everything for today</h3><p class="muted" style="margin-top:6px">Safe travels home.</p></div>`;
+  }
+
+  return `${hero(`Day ${day.n} of 10`, `<h1>${esc(day.title)}</h1><p class="sub">${fmtDate(day.date, true)}${day.holiday && !day.title.includes(day.holiday) ? `, ${day.holiday}` : ''}. ${esc(day.city ? PLACES[day.city].name : 'Heading home')}</p>`, day.city || 'machu')}
+    <div class="wrap">
+      <div class="section stack">${installCard()}${groupPrompt()}${nextCard}</div>
+      <div class="section"><h2>Today\u2019s plan</h2><div class="card">${timelineHTML(day, true)}</div></div>
+      <div class="section pair">
+        <a class="tile" href="#/tool/weather"><div class="rib" aria-hidden="true"></div><div class="in"><div class="lab">Weather, ${esc(CITIES[city].name)}</div>
+          ${wx && wx.current ? `<div class="big">${wxIcon(wx.current.weather_code)}${Math.round(wx.current.temperature_2m)}°</div><div class="sm">High ${Math.round(wx.daily.temperature_2m_max[0])}°, low ${Math.round(wx.daily.temperature_2m_min[0])}°</div>` : `<div class="big">–</div><div class="sm">Connect to load</div>`}
+        </div></a>
+        <a class="tile" href="#/tool/altitude"><div class="rib b" aria-hidden="true"></div><div class="in"><div class="lab">Sleeping at</div><div class="big">${alt ? alt.sleep.toLocaleString() : '–'}<span style="font-size:1rem">&nbsp;ft</span></div><div class="sm">${alt ? esc(alt.sleepAt) : 'Home'}</div></div></a>
+      </div>
+      <div class="section">${day.hotel ? hotelCard(day.hotel, 'Tonight') : `<div class="card"><h3>No hotel tonight</h3><p class="muted" style="margin-top:6px">${day.n === 9 ? 'You fly overnight to New York.' : 'You’re heading home.'}</p></div>`}</div>
+      <div class="section"><a class="btn wide primary" href="#/day/${day.n}">${icon('schedule')}See all of Day ${day.n}</a></div>
+    </div>`;
+}
+
+function glance() {
+  return `<div class="glance">${DAYS.map((d) => `<a href="#/day/${d.n}"><b>${d.n}</b><span>${fmtDate(d.date).split(', ')[1]}</span></a>`).join('')}</div>`;
+}
+
+function viewSchedule() {
+  const t = now(); const di = phase(t) === 'during' ? currentDayIndex(t) : -1;
+  return `${TOP}<div class="wrap"><div class="tabtitle"><h1>Schedule</h1><p>Ten days, Lima to Cusco. Tap a day for times, hotel and tips.</p></div>
+    <ul class="days section">${DAYS.map((d, i) => {
+      const cls = ['dayrow']; if (i === di) cls.push('today'); if (di >= 0 && i < di) cls.push('done');
+      const sleep = d.hotel ? `Tonight: ${HOTELS[d.hotel].short}` : d.n === 9 ? 'Overnight flight' : 'Home';
+      return `<li><a class="${cls.join(' ')}" href="#/day/${d.n}">
+        ${patch(d.n, i === di ? '#C2185B' : PATCH_COLORS[i % 4])}
+        <div><div class="date">${i === di ? 'Today, ' : ''}${fmtDate(d.date)}${d.holiday ? `<span class="holiday">${d.holiday}</span>` : ''}</div><h3>${esc(d.title)}</h3><div class="sleep">${sleep}</div></div>
+        ${icon('chev', 'chev')}</a></li>`;
+    }).join('')}</ul></div>`;
+}
+
+function viewDay(n) {
+  const d = DAYS[n - 1]; if (!d) return viewSchedule();
+  const t = now(); const live = phase(t) === 'during' && currentDayIndex(t) === n - 1;
+  const meal = (k, name) => d.meals.includes(k) ? `<span class="meal">${icon('check')}${name}</span>` : `<span class="meal off">${name} on your own</span>`;
+  return `${TOP}<header class="pagehead"><div class="wrap">
+      <a class="back" href="#/schedule">${icon('back')}Schedule</a>
+      <div class="dayhead">${patch(d.n, '#C2185B', true)}
+        <div><p class="meta">${fmtDate(d.date, true)}${d.holiday && !d.title.includes(d.holiday) ? `, ${d.holiday}` : ''}</p><h1>${esc(d.title)}</h1></div></div>
+    </div></header>
+    <div class="wrap">
+      <div class="section" style="margin-top:6px"><p style="font-size:1.05rem">${esc(d.summary)}</p></div>
+      ${d.meals.length ? `<div class="section"><h2>Meals included</h2><div class="meals">${meal('B', 'Breakfast')}${meal('L', 'Lunch')}${meal('D', 'Dinner')}</div></div>` : ''}
+      <div class="section"><h2>Plan for the day</h2><div class="card">${timelineHTML(d, live)}</div>
+        ${d.n === 1 && !S.group ? `<p class="small muted" style="margin-top:10px">Tip: choose your home city in Settings to see only your flights.</p>` : ''}</div>
+      ${d.hotel ? `<div class="section"><h2>Tonight’s hotel</h2>${hotelCard(d.hotel, HOTELS[d.hotel].city)}</div>` : ''}
+      ${d.tips.length ? `<div class="section"><h2>Good to know</h2><div class="card"><ul class="list">${d.tips.map((x) => `<li>${esc(x)}</li>`).join('')}</ul></div></div>` : ''}
+      ${d.bring.length ? `<div class="section"><h2>Bring today</h2><div class="card"><ul class="list">${d.bring.map((x) => `<li>${esc(x)}</li>`).join('')}</ul></div></div>` : ''}
+      ${d.city ? `<div class="section"><a class="btn wide" href="#/place/${d.city}">${icon('explore')}Things to do in ${esc(PLACES[d.city].name)}</a></div>` : ''}
+      <div class="section pager">
+        ${n > 1 ? `<a class="btn" href="#/day/${n - 1}">${icon('back')}Day ${n - 1}</a>` : '<span></span>'}
+        ${n < 10 ? `<a class="btn" href="#/day/${n + 1}">Day ${n + 1}${icon('chev')}</a>` : '<span></span>'}
+      </div>
+    </div>`;
+}
+
+function passHTML(f) {
+  const dayN = DAYS.findIndex((d) => d.date === f.date) + 1;
+  const tzD = f.depTz === -6 ? 'Chicago time' : 'Local time';
+  const tzA = f.arrTz === -6 ? 'Chicago time' : 'Local time';
+  const dateLabel = f.id === 'LA2468' ? 'Sunday night, Dec 27' : fmtDate(f.date, true);
+  return `<article class="pass">
+    <div class="top"><span class="no">${f.no}</span><span>${dateLabel}</span></div>
+    <div class="route">
+      <div><div class="code">${f.fc}</div><div class="city">${f.from}</div></div>
+      <div class="mid">${icon('flight')}</div>
+      <div class="end"><div class="code">${f.tc}</div><div class="city">${f.to}</div></div>
+    </div>
+    <div class="tear"></div>
+    <div class="times">
+      <div><div class="lab">Departs</div><b>${fmtTime(f.dep)}</b><span class="small muted">${tzD}</span></div>
+      <div class="end"><div class="lab">Arrives</div><b>${fmtTime(f.arr)}</b><span class="small muted">${tzA}</span></div>
+    </div>
+    ${f.note ? `<div class="note"><span class="flag">${esc(f.note)}</span></div>` : ''}
+  </article>`;
+}
+function viewFlights() {
+  const fl = S.group ? groupFlights(S.group) : [];
+  let list = '';
+  fl.forEach((f, i) => {
+    if (i > 0) {
+      const prev = fl[i - 1]; const gap = depTs(f) - arrTs(prev);
+      list += gap < 12 * 3600e3 ? `<div class="layover">${icon('clock')}${fmtDur(gap)} in ${prev.to}</div>` : `<div class="gapday">In ${prev.to === 'Lima' && prev.date === TRIP.start ? 'Lima' : 'Peru'} until ${fmtDate(f.date)}</div>`;
+    }
+    list += passHTML(f);
+  });
+  return `${TOP}<div class="wrap"><div class="tabtitle"><h1>Flights</h1><p>Flight numbers and times only. Your tickets and booking details stay with SITA and the airline.</p></div>
+    <div class="section"><h2 style="margin-bottom:10px">I’m flying from</h2>${groupPicker()}</div>
+    ${S.group ? `<div class="section">${list}</div>
+      <div class="section"><div class="notice"><h3>Checking in</h3><p>Some flights carry a LATAM number but may be flown by a partner airline. Look for “operated by” on your ticket and check in with that airline. Arrive 3 hours early for international flights and 2 hours early for flights inside Peru.</p></div></div>`
+    : `<div class="section card"><p>Choose your city above to see your flights.</p></div>`}
+  </div>`;
+}
+
+function viewExplore() {
+  const done = S.stamps.size;
+  return `${TOP}<div class="wrap"><div class="tabtitle"><h1>Explore</h1><p>What to see and eat in each place, beyond the schedule.</p></div>
+    <div class="section">${['lima', 'valley', 'machu', 'cusco'].map((k) => `<a class="placerow" href="#/place/${k}"><div class="ic">${thumb(k)}</div>
+      <div><h3>${PLACES[k].name}</h3><p>${PLACES[k].days}. ${PLACES[k].alt}</p></div>${icon('chev', 'chev')}</a>`).join('')}</div>
+    <div class="section"><h2>Peru Passport</h2><a class="passport-cover" href="#/passport"><div><h3>Collect stamps as you go</h3><p>Try the food, see the sights, tap to stamp.</p></div><div class="count">${done}<small>of ${STAMPS.length}</small></div></a></div>
+  </div>`;
+}
+function viewPlace(k) {
+  const p = PLACES[k]; if (!p) return viewExplore();
+  const hotelKey = Object.keys(HOTELS).find((h) => HOTELS[h].place === k);
+  const onPlan = p.see.filter((s) => s.on), extra = p.see.filter((s) => !s.on);
+  const li = (s) => `<li><b>${esc(s.t)}</b><span>${esc(s.d)}</span></li>`;
+  return `${pageHead('explore', 'Explore', p.name, `${p.days}. ${p.alt}.`)}
+    <div class="wrap">
+      <div class="section"><p style="font-size:1.05rem">${esc(p.intro)}</p></div>
+      ${onPlan.length ? `<div class="section"><h2>On your schedule</h2><div class="card"><ul class="sees">${onPlan.map(li).join('')}</ul></div></div>` : ''}
+      ${extra.length ? `<div class="section"><h2>If you have free time</h2><div class="card"><ul class="sees">${extra.map(li).join('')}</ul></div></div>` : ''}
+      <div class="section"><h2>Eat and drink</h2><div class="card"><ul class="list">${p.eat.map((x) => `<li>${esc(x)}</li>`).join('')}</ul></div></div>
+      <div class="section"><h2>Good to know</h2><div class="card"><ul class="list">${p.know.map((x) => `<li>${esc(x)}</li>`).join('')}</ul></div></div>
+      ${hotelKey ? `<div class="section"><h2>Where you stay</h2>${hotelCard(hotelKey, HOTELS[hotelKey].nights)}</div>` : ''}
+    </div>`;
+}
+function viewPassport() {
+  const n = S.stamps.size;
+  return `${pageHead('explore', 'Explore', 'Peru Passport', 'Tap a stamp when you’ve done it.')}
+    <div class="wrap">
+      <div class="section"><p><b>${n} of ${STAMPS.length}</b> stamps collected</p><div class="meter"><i style="width:${(n / STAMPS.length) * 100}%"></i></div></div>
+      <div class="section stamps">${STAMPS.map((s, i) => `<button class="stamp" type="button" data-stamp="${s.id}" aria-pressed="${S.stamps.has(s.id)}" style="--r:${[-9, 6, -4, 10, -12, 3][i % 6]}deg">
+        <span class="ring" aria-hidden="true">${s.e}</span><span class="lbl">${esc(s.t)}</span></button>`).join('')}</div>
+      <p class="foot">Stamps are saved on this phone only.</p>
+    </div>`;
+}
+
+function viewTools() {
+  const T = [
+    ['money', 'Money', 'Soles to dollars, tipping', 'c-gold', 'money'],
+    ['phrases', 'Phrases', 'Spanish you can hear', 'c-orange', 'chat'],
+    ['weather', 'Weather', 'Forecast for each stop', 'c-indigo', 'cloud'],
+    ['altitude', 'Altitude', 'How high you’ll be', 'c-jade', 'mountain'],
+    ['packing', 'Packing list', 'Check things off', 'c-jade', 'pack'],
+    ['hotels', 'Hotels', 'Call, directions, addresses', 'c-indigo', 'bed'],
+    ['emergency', 'Emergency', 'Numbers to call', 'c-crimson', 'sos'],
+    ['settings', 'Settings', 'Text size, your city', 'c-indigo', 'gear']
+  ];
+  return `${TOP}<div class="wrap"><div class="tabtitle"><h1>Tools</h1><p>Handy things for every day of the trip.</p></div>
+    <div class="section tools">${T.map(([k, t, s, c, ic]) => `<a class="tool" href="#/tool/${k}"><div class="rib ${['', 'b', 'c'][T.findIndex((x) => x[0] === k) % 3]}" aria-hidden="true"></div><div class="in"><div class="ti ${c}">${icon(ic)}</div><div><b>${t}</b><br><span>${s}</span></div></div></a>`).join('')}</div></div>`;
+}
+
+function viewMoney() {
+  const r = rate();
+  const upd = NET.fx ? `Live rate, updated ${new Date(NET.fx.at).toLocaleDateString(undefined, { month: 'short', day: 'numeric' })}` : 'Saved rate from December 2026. Connect to the internet to refresh.';
+  return `${pageHead('tools', 'Tools', 'Money', `$1 = S/${r.toFixed(2)}. ${upd}`)}
+    <div class="wrap">
+      <div class="section card converter">
+        <label for="amt" id="amtlab">${S.usd ? 'Soles (S/)' : 'Dollars ($)'}</label>
+        <div class="field"><span>${S.usd ? 'S/' : '$'}</span><input id="amt" inputmode="decimal" type="text" placeholder="0" autocomplete="off" value="${store.get('amt', '')}"></div>
+        <div class="result" id="res" aria-live="polite"></div>
+        <div class="chips">${(S.usd ? [10, 20, 50, 100, 200] : [5, 10, 20, 50, 100]).map((v) => `<button class="chip" data-amt="${v}">${S.usd ? 'S/' : '$'}${v}</button>`).join('')}</div>
+        <button class="btn wide swap" data-act="swap">${icon('swap')}Switch to ${S.usd ? 'dollars to soles' : 'soles to dollars'}</button>
+      </div>
+      <div class="section"><h2>Tipping guide</h2><div class="card"><table class="rows">${TIPPING.map(([a, b]) => `<tr><th>${a}</th><td>${b}</td></tr>`).join('')}</table></div></div>
+      <div class="section"><h2>Cash and cards</h2><div class="card"><ul class="list">
+        <li>Visa and Mastercard are the most widely accepted. Some places add a fee of 5% or more for cards.</li>
+        <li>US dollars must be clean and untorn, or they will be refused.</li>
+        <li>Use ATMs inside banks or hotels. Bills of S/10 and S/20 are easiest to spend.</li>
+        <li>Markets and taxis are cash only. Keep coins for restrooms (usually S/1).</li>
+      </ul></div></div>
+    </div>`;
+}
+function updateMoney() {
+  const el = document.getElementById('amt'); if (!el) return;
+  const v = parseFloat(el.value.replace(/,/g, '')); store.set('amt', el.value);
+  const out = document.getElementById('res');
+  if (isNaN(v)) { out.textContent = S.usd ? '= $0.00' : '= S/0.00'; return; }
+  out.textContent = S.usd ? `= $${(v / rate()).toFixed(2)}` : `= S/${(v * rate()).toFixed(2)}`;
+}
+
+function viewPhrases() {
+  const can = 'speechSynthesis' in window;
+  return `${pageHead('tools', 'Tools', 'Phrases', can ? 'Tap the speaker to hear it out loud.' : 'Say it slowly. People are patient and kind.')}
+    <div class="wrap">${PHRASES.map((g) => `<div class="section"><h2>${g.group}</h2>${g.note ? `<p class="muted small" style="margin:-6px 0 10px">${g.note}</p>` : ''}<div class="card">
+      ${g.items.map(([en, es, say]) => `<div class="phrase"><div><div class="en">${esc(en)}</div><div class="es">${esc(es)}</div><div class="say">${esc(say)}</div></div>
+        ${can ? `<button class="speak" data-say="${esc(es)}" aria-label="Hear ${esc(es)}">${icon('speak')}</button>` : ''}</div>`).join('')}
+    </div></div>`).join('')}</div>`;
+}
+function speak(text) {
+  try {
+    const u = new SpeechSynthesisUtterance(text.replace(/\//g, ','));
+    const v = speechSynthesis.getVoices().filter((x) => /^es/i.test(x.lang));
+    const pick = v.find((x) => /es-(MX|US|419|PE)/i.test(x.lang)) || v[0];
+    if (pick) u.voice = pick; u.lang = pick ? pick.lang : 'es-MX'; u.rate = .85;
+    speechSynthesis.cancel(); speechSynthesis.speak(u);
+  } catch (e) {}
+}
+
+function viewWeather() {
+  const W = NET.wx && NET.wx.data;
+  const stops = [['lima', [1, 2, 9]], ['valley', [3, 4]], ['machu', [5, 6]], ['cusco', [7, 8, 9]]];
+  return `${pageHead('tools', 'Tools', 'Weather', 'December is the rainy season in the mountains. Mornings are often clear, with showers in the afternoon.')}
+    <div class="wrap">${stops.map(([k, ns]) => {
+      const w = W && W[k];
+      const rows = ns.map((n) => {
+        const d = DAYS[n - 1]; const i = w && w.daily ? w.daily.time.indexOf(d.date) : -1;
+        if (i < 0) return `<div class="wx-day"><span>Day ${n}, ${fmtDate(d.date)}</span><span></span><span class="hl muted small">Not yet</span></div>`;
+        return `<div class="wx-day"><span>Day ${n}, ${fmtDate(d.date)}${w.daily.precipitation_probability_max[i] != null ? `<span class="rain">${w.daily.precipitation_probability_max[i]}% chance of rain</span>` : ''}</span>${wxIcon(w.daily.weather_code[i])}<span class="hl">${Math.round(w.daily.temperature_2m_max[i])}° / ${Math.round(w.daily.temperature_2m_min[i])}°</span></div>`;
+      }).join('');
+      return `<div class="section card"><div class="wx-city"><div><h2>${CITIES[k].name}</h2><p class="small muted">Right now</p></div>
+        <div class="wx-now">${w && w.current ? `${wxIcon(w.current.weather_code)}${Math.round(w.current.temperature_2m)}°F` : '–'}</div></div>
+        <div class="wx-days">${rows}</div></div>`;
+    }).join('')}
+    <p class="foot">${W ? `Updated ${new Date(NET.wx.at).toLocaleString(undefined, { month: 'short', day: 'numeric', hour: 'numeric', minute: '2-digit' })}. Forecasts reach about 2 weeks ahead.` : 'Connect to the internet to load the forecast.'} Data from Open-Meteo.</p></div>`;
+}
+
+function viewAltitude() {
+  const W = 340, H = 200, top = 14, base = 160, max = 13000;
+  const y = (ft) => base - (ft / max) * (base - top);
+  const bw = 24, gap = (W - 36 - ALTITUDE.length * bw) / (ALTITUDE.length - 1);
+  const x = (i) => 36 + i * (bw + gap);
+  let svg = `<svg class="alt-chart" viewBox="0 0 ${W} ${H}" role="img" aria-label="Chart of sleeping elevation and highest point for each day">`;
+  [0, 4000, 8000, 12000].forEach((v) => { svg += `<line class="ax" x1="30" x2="${W}" y1="${y(v)}" y2="${y(v)}"/><text x="26" y="${y(v) + 4}" text-anchor="end">${v ? v / 1000 + 'k' : '0'}</text>`; });
+  ALTITUDE.forEach((a, i) => {
+    const h = base - y(a.sleep);
+    svg += `<path class="bar" data-i="${i}" d="M${x(i)} ${base}V${y(a.sleep) + 4}a4 4 0 0 1 4-4h${bw - 8}a4 4 0 0 1 4 4V${base}z"/>`;
+    if (a.peak) svg += `<circle class="pk" cx="${x(i) + bw / 2}" cy="${y(a.peak)}" r="5.5"/>`;
+    svg += `<text x="${x(i) + bw / 2}" y="${base + 16}" text-anchor="middle">${a.n}</text>`;
+    svg += `<rect class="hit" data-i="${i}" x="${x(i) - gap / 2}" y="0" width="${bw + gap}" height="${H}"/>`;
+  });
+  svg += `<text x="${W / 2 + 15}" y="${H - 4}" text-anchor="middle">Day</text></svg>`;
+  return `${pageHead('tools', 'Tools', 'Altitude', 'Your trip goes down into the valley first, then up to Cusco. That order helps your body adjust.')}
+    <div class="wrap">
+      <div class="section card">
+        <div class="alt-key"><span><i></i>Where you sleep</span><span><i class="p"></i>Highest point that day</span></div>
+        ${svg}<div class="alt-read" id="altread" aria-live="polite">Tap a day to see the details.</div>
+      </div>
+      <div class="section"><h2>Day by day</h2><div class="card"><table class="rows">${ALTITUDE.map((a) => `<tr><th>Day ${a.n}</th><td>Sleep at ${a.sleepAt}, ${a.sleep.toLocaleString()} ft${a.peak ? `<br><span class="muted small">Highest: ${a.peakAt}, ${a.peak.toLocaleString()} ft</span>` : ''}</td></tr>`).join('')}</table></div></div>
+      <div class="section"><h2>Feeling good up high</h2><div class="card"><ul class="list">
+        <li>Walk slowly for the first day or two, especially on stairs.</li>
+        <li>Drink lots of water. The air is very dry.</li>
+        <li>Eat light meals and go easy on alcohol the first night at altitude.</li>
+        <li>Coca tea is a traditional remedy and is free in many hotel lobbies.</li>
+        <li>A mild headache or shortness of breath is common. Many hotels have oxygen if you ask.</li>
+        <li>Get medical help for a severe headache that won’t go away, confusion, or trouble breathing at rest. Call 106.</li>
+        <li>Anyone with heart or lung conditions should talk to their doctor before the trip, including about altitude medicine.</li>
+      </ul></div></div>
+    </div>`;
+}
+
+function viewPacking() {
+  let total = 0; PACKING.forEach((g) => total += g.items.length);
+  const got = PACKING.reduce((a, g) => a + g.items.filter((it) => S.packed.has(it)).length, 0);
+  return `${pageHead('tools', 'Tools', 'Packing list', 'Your checks are saved on this phone.')}
+    <div class="wrap">
+      <div class="section"><p><b id="pk-count">${got} of ${total}</b> packed</p><div class="meter"><i id="pk-bar" style="width:${(got / total) * 100}%"></i></div></div>
+      ${PACKING.map((g) => `<div class="section"><h2>${g.group}</h2><div class="card">${g.items.map((it) => `<label class="check"><input type="checkbox" data-pack="${esc(it)}" ${S.packed.has(it) ? 'checked' : ''}><span class="box">${icon('check')}</span><span>${esc(it)}</span></label>`).join('')}</div></div>`).join('')}
+    </div>`;
+}
+function viewHotels() {
+  return `${pageHead('tools', 'Tools', 'Hotels', 'All four hotels, in trip order.')}
+    <div class="wrap">${Object.keys(HOTELS).map((k) => `<div class="section">${hotelCard(k, `${HOTELS[k].city}, ${HOTELS[k].nights}`)}<p class="small muted" style="margin:10px 4px 0">${esc(HOTELS[k].blurb)}</p></div>`).join('')}</div>`;
+}
+function viewEmergency() {
+  return `${pageHead('tools', 'Tools', 'Emergency', 'These calls are free from any phone in Peru.')}
+    <div class="wrap"><div class="section card">${EMERGENCY.map((e) => `<div class="sos"><div><b>${esc(e.t)}</b><span>${esc(e.n)}</span></div>
+      <div style="display:flex;gap:6px">${e.wa ? `<a class="btn" href="https://wa.me/${e.wa}" target="_blank" rel="noopener" aria-label="WhatsApp ${esc(e.t)}">${icon('wa')}</a>` : ''}<a class="btn call" href="tel:${e.tel}">${icon('phone')}Call</a></div></div>`).join('')}</div>
+      <div class="section"><h2>Your hotels</h2><div class="card">${Object.keys(HOTELS).map((k) => `<div class="sos"><div><b>${esc(HOTELS[k].name)}</b><span>${HOTELS[k].phoneShow}</span></div><a class="btn call" href="tel:${HOTELS[k].phone}">${icon('phone')}Call</a></div>`).join('')}</div></div>
+      <div class="section"><div class="notice"><h3>If you lose your passport</h3><p>Call the US Embassy in Lima at +51 1 618 2000. Keep a photo of your passport’s photo page on your phone.</p></div></div>
+    </div>`;
+}
+function viewSettings() {
+  const opt = (name, val, label, cur) => `<button type="button" data-${name}="${val}" aria-pressed="${cur === val}">${label}</button>`;
+  return `${pageHead('tools', 'Tools', 'Settings')}
+    <div class="wrap section">
+      <div class="setting"><h3>I’m flying from</h3>${groupPicker()}<p>Shows only your flights on the Flights tab and in the schedule.</p></div>
+      <div class="setting"><h3>Text size</h3><div class="seg">${opt('size', '1', 'Normal', S.size)}${opt('size', '2', 'Large', S.size)}${opt('size', '3', 'Largest', S.size)}</div></div>
+      <div class="setting"><h3>Appearance</h3><div class="seg">${opt('theme', 'auto', 'Automatic', S.theme)}${opt('theme', 'light', 'Light', S.theme)}${opt('theme', 'dark', 'Dark', S.theme)}</div><p>Automatic follows your phone’s light or dark setting.</p></div>
+      <div class="setting"><h3>Add to your Home Screen</h3><p style="font-size:1rem;color:var(--ink)">In Safari, tap the Share button, then <b>Add to Home Screen</b>. Once it’s opened there with internet, the app works without a signal.</p></div>
+      <p class="foot">Pocket Peru, made for our December 2026 trip.</p>
+    </div>`;
+}
+function viewDriver(k) {
+  const h = HOTELS[k]; if (!h) return viewTools();
+  return `<div class="driver" role="dialog" aria-label="Address for the driver">
+    ${TOP}
+    <p class="please">Por favor, lléveme a:</p>
+    <p class="dest">${esc(h.driver.split('\n')[0])}</p><p class="dest-addr">${esc(h.driver.split('\n').slice(1).join('\n'))}</p>
+    <p class="en">"Please take me to:" Show this screen to your taxi driver.<br>Hotel phone: ${h.phoneShow}</p>
+    <a class="btn wide" href="javascript:history.back()" data-act="close-driver">${icon('x')}Close</a>
+  </div>`;
+}
+
+/* ---------- Router ---------- */
+const TABS = [['today', 'Today', 'today'], ['schedule', 'Schedule', 'schedule'], ['flights', 'Flights', 'flight'], ['explore', 'Explore', 'explore'], ['tools', 'Tools', 'tools']];
+const main = document.getElementById('main');
+const tabbar = document.getElementById('tabbar');
+tabbar.innerHTML = `<nav aria-label="Main">${TABS.map(([k, l, ic]) => `<a href="#/${k}" data-tab="${k}">${icon(ic)}<span>${l}</span></a>`).join('')}</nav>`;
+let lastRoute = '';
+function render(keepScroll) {
+  const parts = (location.hash.replace(/^#\/?/, '') || 'today').split('/');
+  const [r, a] = parts;
+  let html, tab = r;
+  switch (r) {
+    case 'today': html = viewToday(); break;
+    case 'schedule': html = viewSchedule(); break;
+    case 'day': html = viewDay(+a); tab = 'schedule'; break;
+    case 'flights': html = viewFlights(); break;
+    case 'explore': html = viewExplore(); break;
+    case 'place': html = viewPlace(a); tab = 'explore'; break;
+    case 'passport': html = viewPassport(); tab = 'explore'; break;
+    case 'tools': html = viewTools(); break;
+    case 'driver': html = viewDriver(a); tab = 'tools'; break;
+    case 'tool': tab = 'tools'; html = ({ money: viewMoney, phrases: viewPhrases, weather: viewWeather, altitude: viewAltitude, packing: viewPacking, hotels: viewHotels, emergency: viewEmergency, settings: viewSettings }[a] || viewTools)(); break;
+    default: html = viewToday(); tab = 'today';
+  }
+  main.innerHTML = html;
+  tabbar.querySelectorAll('a').forEach((el) => { if (el.dataset.tab === tab) el.setAttribute('aria-current', 'page'); else el.removeAttribute('aria-current'); });
+  tabbar.style.display = r === 'driver' ? 'none' : '';
+  const route = parts.join('/');
+  if (!keepScroll && route !== lastRoute) window.scrollTo(0, 0);
+  lastRoute = route;
+  if (r === 'tool' && a === 'money') updateMoney();
+  const titles = { today: 'Today', schedule: 'Schedule', flights: 'Flights', explore: 'Explore', tools: 'Tools' };
+  document.title = 'Pocket Peru' + (titles[tab] && r !== 'today' ? ' – ' + titles[tab] : '');
+}
+window.addEventListener('hashchange', () => render());
+
+/* ---------- Events ---------- */
+document.addEventListener('click', (ev) => {
+  const t = ev.target.closest('button, a'); if (!t) return;
+  if (t.dataset.group) { S.group = t.dataset.group; store.set('group', S.group); render(true); return; }
+  if (t.dataset.size) { S.size = t.dataset.size; store.set('size', S.size); applyPrefs(); render(true); return; }
+  if (t.dataset.theme) { S.theme = t.dataset.theme; store.set('theme', S.theme); applyPrefs(); render(true); return; }
+  if (t.dataset.stamp) {
+    const id = t.dataset.stamp; const on = !S.stamps.has(id);
+    on ? S.stamps.add(id) : S.stamps.delete(id); store.set('stamps', [...S.stamps]);
+    t.setAttribute('aria-pressed', on); t.classList.toggle('just', on);
+    const n = S.stamps.size; const p = main.querySelector('.section p b'); if (p) p.textContent = `${n} of ${STAMPS.length}`;
+    const bar = main.querySelector('.meter i'); if (bar) bar.style.width = (n / STAMPS.length) * 100 + '%';
+    if (on && navigator.vibrate) navigator.vibrate(18);
+    return;
+  }
+  if (t.dataset.say) { speak(t.dataset.say); return; }
+  if (t.dataset.amt) { const el = document.getElementById('amt'); el.value = t.dataset.amt; updateMoney(); return; }
+  const act = t.dataset.act;
+  if (act === 'swap') { S.usd = !S.usd; store.set('usd', S.usd); store.set('amt', ''); render(true); return; }
+  if (act === 'hide-install') { S.hideInstall = true; store.set('hideInstall', true); const c = document.getElementById('install'); if (c) c.remove(); return; }
+  if (act === 'close-driver') { ev.preventDefault(); if (history.length > 1) history.back(); else location.hash = '#/tools'; return; }
+});
+document.addEventListener('input', (ev) => {
+  if (ev.target.id === 'amt') updateMoney();
+  if (ev.target.dataset && ev.target.dataset.pack != null) {
+    const it = ev.target.dataset.pack; ev.target.checked ? S.packed.add(it) : S.packed.delete(it); store.set('packed', [...S.packed]);
+    let total = 0; PACKING.forEach((g) => total += g.items.length);
+    document.getElementById('pk-count').textContent = `${S.packed.size} of ${total}`;
+    document.getElementById('pk-bar').style.width = (S.packed.size / total) * 100 + '%';
+  }
+});
+// Altitude chart: tap to read
+document.addEventListener('click', (ev) => {
+  const h = ev.target.closest('.alt-chart .hit'); if (!h) return;
+  const i = +h.dataset.i; const a = ALTITUDE[i];
+  document.querySelectorAll('.alt-chart .bar').forEach((b) => b.classList.toggle('sel', +b.dataset.i === i));
+  document.getElementById('altread').innerHTML = `<b>Day ${a.n}, ${fmtDate(DAYS[i].date)}</b><br>Sleep at ${a.sleepAt}: ${a.sleep.toLocaleString()} ft${a.peak ? `<br>Highest: ${a.peakAt}, ${a.peak.toLocaleString()} ft` : ''}`;
+});
+
+/* ---------- Boot ---------- */
+render();
+loadWeather().then(() => { const r = location.hash; if (/today|weather|^$|^#\/?$/.test(r)) render(true); });
+loadRate().then(() => { if (/money/.test(location.hash)) render(true); });
+setInterval(() => {
+  const r = location.hash.replace(/^#\/?/, '') || 'today';
+  if (r === 'today' && document.visibilityState === 'visible') render(true);
+}, 30000);
+document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'visible' && /^(#\/?)?(today)?$/.test(location.hash)) render(true); });
+if ('speechSynthesis' in window) speechSynthesis.getVoices();
+if ('serviceWorker' in navigator && location.protocol === 'https:') navigator.serviceWorker.register('sw.js').catch(() => {});
+})();
+
+</script>
+</body>
+</html>
